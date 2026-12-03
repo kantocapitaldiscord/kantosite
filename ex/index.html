@@ -589,6 +589,104 @@ html{scroll-behavior:smooth}
 @media (max-width:640px){.kc-mq{gap:30px;--g:56px;--s:136px}.kc-mqr img{zoom:.75}.kc-lvp{top:-14px;right:-16px;font-size:8px;padding:2px 6px}}
 @media (prefers-reduced-motion: reduce){.kc-mqr{animation:none}}
 @media (min-width:761px){.kc-cmpj .kc-getxin{height:54px;padding:0 24px 0 28px;font-size:15px}.kc-cmpj .kc-getxl{width:52px;height:31px;top:4px}}
+.kc-insrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;gap:40px;margin-top:36px}
+.kc-insg{position:relative;width:100%;max-width:400px;aspect-ratio:1;margin:0 auto}
+.kc-core{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.kc-rt1{transform-origin:200px 200px;animation:kcRot 26s linear infinite}
+.kc-rt2{transform-origin:200px 200px;animation:kcRot 60s linear infinite reverse}
+.kc-rt3{transform-origin:200px 200px;animation:kcRot 14s linear infinite}
+@keyframes kcRot{to{transform:rotate(360deg)}}
+.kc-cl{stroke:#E7B53F;stroke-width:1.4;stroke-linecap:round;stroke-dasharray:3 9;opacity:.7;animation:kcFlow 1.2s linear infinite}
+@keyframes kcFlow{to{stroke-dashoffset:-12}}
+.kc-cn{fill:#0B0B0B;stroke:#F6D27E;stroke-width:1.6;animation:kcNode 2.4s ease-in-out infinite}
+@keyframes kcNode{50%{fill:#F6D27E}}
+.kc-coreimg{position:absolute;left:5%;top:5%;width:90%;height:90%}
+.kc-coreimg img{display:block;width:100%;height:100%;object-fit:contain;animation:kcIns 7s ease-in-out infinite}
+.kc-cc{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font-family:'Geist Mono',monospace;font-size:11px;letter-spacing:.06em;color:#E8D9B0;padding:4px 9px;border-radius:999px;background:rgba(12,12,12,.85);box-shadow:inset 0 0 0 1px rgba(201,150,47,.45),0 0 14px rgba(231,181,63,.15)}
+
+@media (prefers-reduced-motion: reduce){.kc-rt1,.kc-rt2,.kc-rt3,.kc-cl,.kc-cn{animation:none}}
+@keyframes kcIns{0%,100%{transform:translateY(0) scale(1);filter:saturate(1) brightness(1)}50%{transform:translateY(-10px) scale(1.03);filter:saturate(1.25) brightness(1.12)}}
+.kc-tr{margin-top:56px}
+.kc-trh{text-align:center;font-family:'Antonio',sans-serif;font-weight:700;font-size:clamp(24px,3vw,34px);text-transform:uppercase;color:#8C8C8C;letter-spacing:.02em;margin-bottom:22px}
+.kc-trh span{color:#F0EDE6}
+.kc-trg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.kc-trt{position:relative;padding:18px 18px 16px;border-radius:16px;background:linear-gradient(180deg,#111,#0A0A0A);box-shadow:inset 0 0 0 1px #242424;font-family:'Geist',sans-serif;text-align:left}
+.kc-trt b{display:block;font-size:15px;font-weight:600;color:#F0EDE6;margin-bottom:6px;padding-right:20px}
+.kc-trt small{display:block;font-size:12.5px;line-height:1.5;color:#9A9A9A}
+.kc-trd{position:absolute;top:20px;right:18px;width:8px;height:8px;border-radius:50%;background:#E7B53F;box-shadow:0 0 10px rgba(231,181,63,.8);animation:kcTrd 2.4s ease-in-out infinite}
+.kc-trt:nth-child(2) .kc-trd{animation-delay:.4s}.kc-trt:nth-child(3) .kc-trd{animation-delay:.8s}.kc-trt:nth-child(4) .kc-trd{animation-delay:1.2s}.kc-trt:nth-child(5) .kc-trd{animation-delay:1.6s}.kc-trt:nth-child(6) .kc-trd{animation-delay:2s}
+@keyframes kcTrd{0%,100%{opacity:.35;transform:scale(.8)}50%{opacity:1;transform:scale(1.15)}}
+@media (max-width:760px){.kc-trg{grid-template-columns:repeat(2,minmax(0,1fr))}.kc-trt{padding:14px}.kc-trt b{font-size:13.5px}.kc-trt small{font-size:11.5px}}
+.kc-insl{display:flex;flex-direction:column;align-items:center;min-width:0}
+.kc-insw{margin-top:-8%;font-family:'Antonio',sans-serif;font-weight:700;font-size:clamp(44px,6vw,76px);line-height:1;letter-spacing:.14em;padding-left:.14em;background:linear-gradient(180deg,#FFF3CF,#E7B53F 55%,#B8861F);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 18px rgba(231,181,63,.35));position:relative;z-index:1}
+.kc-insw sup{font-size:.28em;letter-spacing:0;vertical-align:top;margin-left:.1em;position:relative;top:.3em}
+@media (max-width:720px){.kc-insw{margin-top:-14px;margin-bottom:46px;font-size:44px}}
+.kc-dfeed{border-radius:18px;background:#313338;box-shadow:0 20px 40px rgba(0,0,0,.5);overflow:hidden;font-family:'Geist',sans-serif;text-align:left}
+.kc-dch{padding:12px 16px;border-bottom:1px solid #26272B;font-size:13px;font-weight:600;color:#DBDEE1;background:#2B2D31}
+.kc-dp{padding:14px 16px 6px;opacity:0;transform:translateY(12px);animation:kcDp .6s cubic-bezier(.2,.9,.2,1) forwards}
+.kc-dp1{animation-delay:.3s}.kc-dp2{animation-delay:1.4s;padding-bottom:16px}
+@keyframes kcDp{to{opacity:1;transform:none}}
+.kc-dhd{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.kc-dav{width:32px;height:32px;flex:none;border-radius:50%;background:#050505;display:flex;align-items:center;justify-content:center;overflow:hidden}.kc-dav img{width:118%;height:118%;object-fit:contain}
+.kc-dhd b{font-size:14px;color:#F2F3F5;font-weight:600}.kc-dbot{font-size:9.5px;font-weight:700;padding:1px 5px;border-radius:4px;background:#5865F2;color:#fff}.kc-dhd small{font-size:11px;color:#949BA4}
+.kc-dem{margin-left:40px;padding:12px 14px;border-radius:6px;background:#2B2D31;border-left:4px solid #E7B53F}
+.kc-demb{border-left-color:#5BA8F5}
+.kc-det{font-size:14.5px;font-weight:700;color:#F2F3F5}.kc-des{margin-top:3px;font-size:12.5px;color:#B5BAC1}
+.kc-drow{display:grid;grid-template-columns:minmax(0,1fr) auto 46px;align-items:center;gap:10px;margin-top:8px;padding:7px 10px;border-radius:6px;background:#232428;font-size:13px;color:#DBDEE1}
+.kc-drow span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kc-drow em{font-style:normal;font-family:'Geist Mono',monospace;font-size:11.5px}.kc-drow em.up{color:#3BD45B}.kc-drow em.dn{color:#F0505B}
+.kc-drow i{font-style:normal;text-align:center;font-size:10px;font-weight:700;letter-spacing:.08em;padding:2px 0;border-radius:4px}
+.kc-hold{color:#F6D27E;background:rgba(231,181,63,.14)}.kc-buy2{color:#3BD45B;background:rgba(59,212,91,.14)}.kc-sell{color:#F0505B;background:rgba(240,80,91,.14)}
+.kc-dnote{margin-top:10px;font-size:12.5px;line-height:1.5;color:#DBDEE1}
+.kc-dsrc{margin-top:8px;font-size:11px;color:#949BA4}
+.kc-chat{display:flex;flex-direction:column;height:440px;border-radius:20px;background:linear-gradient(180deg,#121212,#0A0A0A);box-shadow:inset 0 0 0 1px #262626,0 20px 40px rgba(0,0,0,.5);overflow:hidden}
+.kc-chh{display:flex;align-items:center;gap:12px;padding:14px 16px;border-bottom:1px solid #1E1E1E;font-family:'Geist',sans-serif}
+.kc-chav{width:38px;height:38px;border-radius:50%;background:#050505;box-shadow:inset 0 0 0 1px #2A2A2A;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.kc-chav img{width:120%;height:120%;object-fit:contain}
+.kc-chh b{display:block;font-size:14px;color:#F0EDE6}.kc-chh small{display:flex;align-items:center;gap:6px;font-size:11px;color:#8C8C8C}.kc-chh small i{width:6px;height:6px;border-radius:50%;background:#3BD45B;box-shadow:0 0 6px #3BD45B}
+.kc-chai{margin-left:auto;font-family:'Geist Mono',monospace;font-size:10px;letter-spacing:.14em;padding:3px 8px;border-radius:999px;color:#C9CDFB;background:linear-gradient(90deg,rgba(120,90,255,.25),rgba(80,170,255,.25));box-shadow:inset 0 0 0 1px rgba(150,140,255,.4)}
+.kc-chlog{flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:12px;padding:16px;overflow:hidden;font-family:'Geist',sans-serif}
+.kc-msg{max-width:86%;padding:10px 14px;border-radius:16px;font-size:14px;line-height:1.5;animation:kcMsgIn .35s cubic-bezier(.2,.9,.2,1) both}
+.kc-msg.u{align-self:flex-end;background:#2A2416;color:#F6E7C2;border-bottom-right-radius:4px;box-shadow:inset 0 0 0 1px rgba(231,181,63,.3)}
+.kc-msg.a{align-self:flex-start;background:#17181B;color:#DBDEE1;border-bottom-left-radius:4px;box-shadow:inset 0 0 0 1px #26282C}
+.kc-msg.a b{color:#3BD45B;font-weight:600}
+.kc-think{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;background:linear-gradient(90deg,#6E6E6E 0%,#F0EDE6 50%,#6E6E6E 100%) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:kcShim 1.4s linear infinite}
+.kc-cur{display:inline-block;width:7px;height:14px;margin-left:2px;vertical-align:-2px;background:#E7B53F;animation:kcBlink .8s steps(2) infinite}
+.kc-mchart{display:block;width:100%;height:54px;margin-top:10px}
+.kc-src{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.kc-src span{font-family:'Geist Mono',monospace;font-size:10px;color:#8C8C8C;padding:2px 7px;border-radius:999px;box-shadow:inset 0 0 0 1px #2A2A2A}
+.kc-chin{display:flex;align-items:center;gap:10px;margin:0 14px 14px;padding:12px 12px 12px 16px;border-radius:14px;background:#0E0E0E;box-shadow:inset 0 0 0 1px #2A2A2A;font-family:'Geist',sans-serif;font-size:13.5px;color:#6E6E6E}
+.kc-chin span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.kc-chin span.on{color:#F0EDE6}
+.kc-chin b{width:30px;height:30px;flex:none;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#050505;background:linear-gradient(90deg,#E7B53F,#FFE9A8,#D19B2F);font-size:15px}
+@keyframes kcMsgIn{from{opacity:0;transform:translateY(10px)}}
+@keyframes kcShim{to{background-position:-200% 0}}
+@keyframes kcBlink{to{visibility:hidden}}
+@media (max-width:860px){.kc-chat{height:420px}}
+.kc-insp{display:flex;flex-direction:column;gap:14px;min-width:0}
+.kc-ic{padding:16px 18px 14px;border-radius:16px;background:linear-gradient(180deg,#121212,#0A0A0A);box-shadow:inset 0 0 0 1px #242424,0 14px 30px rgba(0,0,0,.45)}
+.kc-ich{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:8px;font-family:'Geist',sans-serif}
+.kc-ich span{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#C9A45A}
+.kc-ich em{font-style:normal;font-size:13px;color:#DBDEE1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kc-ic svg{display:block;width:100%;height:auto;overflow:visible}
+.kc-icf{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.kc-tagg,.kc-tagb{font-family:'Geist Mono',monospace;font-size:11px;padding:3px 9px;border-radius:999px}
+.kc-tagg{color:#3BD45B;background:rgba(59,212,91,.1);box-shadow:inset 0 0 0 1px rgba(59,212,91,.35)}
+.kc-tagb{color:#F6D27E;background:rgba(231,181,63,.1);box-shadow:inset 0 0 0 1px rgba(231,181,63,.4)}
+.kc-istat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.kc-istat>div{padding:14px 12px;border-radius:14px;background:#0E0E0E;box-shadow:inset 0 0 0 1px #242424;text-align:center}
+.kc-istat b{display:block;font-family:'Antonio',sans-serif;font-size:28px;line-height:1;color:#F0EDE6}
+.kc-istat b.kc-buy{color:#3BD45B;text-shadow:0 0 14px rgba(59,212,91,.5)}
+.kc-istat small{display:block;margin-top:6px;font-family:'Geist',sans-serif;font-size:10.5px;letter-spacing:.06em;color:#8C8C8C}
+.kc-iex{margin:0;font-family:'Geist',sans-serif;font-size:10.5px;color:#555;text-align:right}
+.kc-draw{stroke-dasharray:700;stroke-dashoffset:700;animation:kcDraw 2.4s cubic-bezier(.4,0,.2,1) .3s forwards}
+.kc-draw2{stroke-dasharray:5 5;stroke-dashoffset:0;opacity:0;animation:kcFade .6s ease 2.4s forwards}
+.kc-pt{opacity:0;animation:kcFade .4s ease 2.2s forwards,kcPulse 2s ease-in-out 2.6s infinite}
+.kc-pt2{animation:kcFade .4s ease 2.9s forwards,kcPulse 2s ease-in-out 3.3s infinite}
+@keyframes kcDraw{to{stroke-dashoffset:0}}
+@keyframes kcFade{to{opacity:1}}
+@keyframes kcPulse{50%{r:7}}
+@media (max-width:720px){.kc-insrow{grid-template-columns:minmax(0,1fr);gap:0;margin-top:8px}.kc-insg{max-width:240px;margin-bottom:-36px;position:relative;z-index:0}.kc-insp{position:relative;z-index:1}}
+@media (min-width:721px) and (max-width:960px){.kc-insrow{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:20px}}
+@media (prefers-reduced-motion: reduce){.kc-coreimg img{animation:none}.kc-draw{animation:none;stroke-dashoffset:0}.kc-draw2,.kc-pt{animation:none;opacity:1}}
 .kc-getx{display:inline-flex;padding:0;border-radius:999px;background:none;border:0;box-shadow:0 0 18px rgba(231,181,63,0.25);text-decoration:none}
 .kc-getxin{display:inline-flex;align-items:center;justify-content:center;gap:0;height:40px;padding:0 16px 0 20px;border-radius:999px;background:linear-gradient(90deg,#E7B53F,#FFE9A8,#D19B2F);color:#000000;font-family:'Geist',sans-serif;font-weight:700;font-size:13px;letter-spacing:0.22em;text-transform:uppercase;transition:filter .2s ease}
 .kc-getxin>span:first-child{margin-right:-0.22em}
@@ -599,6 +697,271 @@ html{scroll-behavior:smooth}
 @keyframes kc-bob{0%,100%{transform:translateY(0);opacity:.7}50%{transform:translateY(7px);opacity:1}}
 @media (prefers-reduced-motion: reduce){.kc-disc svg{animation:none}}
 .kc-far,.kc-far *,.kc-far *::before,.kc-far *::after{animation-play-state:paused!important}
+/*cw-start*/
+@media (min-width:1100px){.kc-anims .ba-pan{zoom:.78}.kc-car.kc-anims>div{flex:0 0 390px}.kc-anw .kc-car.kc-anims{max-width:1180px;padding:22px calc(50% - 195px);scroll-padding:0 calc(50% - 195px)}}
+@media (min-width:1500px){.kc-anims .ba-pan{zoom:.92}.kc-car.kc-anims>div{flex:0 0 450px}.kc-anw .kc-car.kc-anims{max-width:1380px;padding:22px calc(50% - 225px);scroll-padding:0 calc(50% - 225px)}}
+/*cw-end*/
+/*eb-start*/
+.eb-lz{position:absolute;height:0;transform-origin:0 0;z-index:1;pointer-events:none}
+.eb-lz1{position:absolute;left:0;right:0;top:-1.5px;height:3px;transform-origin:0 50%;scale:0 1;animation-duration:5s;animation-timing-function:linear;animation-iteration-count:infinite}
+.eb-lz2{position:absolute;inset:0;border-radius:2px;background:linear-gradient(90deg,rgba(59,212,91,.25),#3BD45B 40%,#B6FFC4);box-shadow:0 0 6px #3BD45B,0 0 14px rgba(59,212,91,.6);transform-origin:0 50%;animation-duration:5s;animation-timing-function:linear;animation-iteration-count:infinite}
+.eb-mx{position:absolute;width:0;height:0;z-index:2;animation-duration:5s;animation-timing-function:linear;animation-iteration-count:infinite}
+.eb-my{animation-duration:5s;animation-timing-function:linear;animation-iteration-count:infinite}
+.eb-lx{--ex:cubic-bezier(.7,0,.9,.6);--ey:cubic-bezier(.7,0,.9,.6)}
+.eb-ly{--ex:cubic-bezier(.7,0,.9,.6);--ey:cubic-bezier(.7,0,.9,.6)}
+.eb-chip{position:absolute;display:flex;align-items:center;gap:8px;padding:7px 11px 7px 8px;border-radius:12px;background:rgba(16,16,18,.94);box-shadow:inset 0 0 0 1px #2A2A2E,0 10px 22px rgba(0,0,0,.5);white-space:nowrap;animation-name:ebFloat,ebGlow;animation-timing-function:ease-in-out,linear;animation-iteration-count:infinite}
+.eb-chip img{width:30px;height:40px;object-fit:contain}
+.eb-chip b{display:block;font-family:'Geist Mono',monospace;font-size:15px;font-weight:500;color:#F0EDE6}
+.eb-chip small{display:block;margin-top:1px;font-size:11px;letter-spacing:.04em;color:#8C8C8C}
+@keyframes ebFloat{0%,100%{translate:0 0}30%{translate:3px -6px}65%{translate:-4px 3px}}
+.eb-card{position:absolute;box-sizing:border-box;width:280px;margin:-88px 0 0 -140px;padding:13px 14px 14px;border-radius:16px;background:rgba(18,18,20,.97);box-shadow:0 0 0 1px #33343A,0 18px 40px rgba(0,0,0,.6);z-index:3;animation:ebCard 5s linear infinite}
+@keyframes ebCard{0%,28.5%{transform:scale(1);filter:brightness(1);box-shadow:0 0 0 0 rgba(59,212,91,0),0 0 0 1px #33343A,0 18px 40px rgba(0,0,0,.6);animation-timing-function:cubic-bezier(.85,0,1,1)}31.5%{transform:scale(1.18);filter:brightness(1.9);box-shadow:0 0 0 0 rgba(59,212,91,.9),0 0 60px rgba(59,212,91,.7),0 0 0 1px #33343A,0 18px 40px rgba(0,0,0,.6);animation-timing-function:linear}32.3%{transform:scale(1.18) translate(5px,-3px);filter:brightness(1.6)}33.1%{transform:scale(1.18) translate(-4px,3px);filter:brightness(1.35)}33.9%{transform:scale(1.18) translate(3px,2px);filter:brightness(1.2)}34.7%{transform:scale(1.18) translate(-2px,-1px);filter:brightness(1.1)}35.5%{transform:scale(1.18);filter:brightness(1);box-shadow:0 0 0 14px rgba(59,212,91,.35),0 0 30px rgba(59,212,91,.3),0 0 0 1px #33343A,0 18px 40px rgba(0,0,0,.6);animation-timing-function:ease-out}41.5%,88%{transform:scale(1.18);filter:brightness(1);box-shadow:0 0 0 28px rgba(59,212,91,0),0 0 0 rgba(59,212,91,0),0 0 0 1px #33343A,0 18px 40px rgba(0,0,0,.6)}92%,100%{transform:scale(1);filter:brightness(1);box-shadow:0 0 0 0 rgba(59,212,91,0),0 0 0 1px #33343A,0 18px 40px rgba(0,0,0,.6)}}
+.eb-hd{display:flex;align-items:center;gap:7px;font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:#8C8C8C}
+.eb-live{width:6px;height:6px;border-radius:50%;background:#F0505B;animation:ebBlink 1.6s ease-in-out infinite}@keyframes ebBlink{50%{opacity:.25}}
+.eb-row{display:flex;align-items:center;gap:12px;margin-top:10px}
+.eb-im{position:relative;width:60px;height:80px;flex:none;display:flex;align-items:center;justify-content:center;border-radius:8px;box-shadow:inset 0 0 0 1px #2E2F35;animation:ebImB 5s ease-in-out infinite}
+.eb-im span{font-family:'Geist Mono',monospace;font-size:26px;color:#4A4D55;animation:ebQ 5s ease-in-out infinite}
+.eb-im img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 8px 12px rgba(0,0,0,.6));animation:ebImg 5s cubic-bezier(.2,.9,.3,1.12) infinite}
+@keyframes ebImg{0%,30.5%{opacity:0;scale:.4}34.5%,86%{opacity:1;scale:1}90%,100%{opacity:0;scale:.9}}
+@keyframes ebQ{0%,30.5%{opacity:1}32.5%,89%{opacity:0}91%,100%{opacity:1}}
+@keyframes ebImB{0%,30.5%{box-shadow:inset 0 0 0 1px #2E2F35}32.5%,89%{box-shadow:inset 0 0 0 1px transparent}91%,100%{box-shadow:inset 0 0 0 1px #2E2F35}}
+.eb-ttl{font-size:15px;font-weight:600;color:#F0EDE6;margin-bottom:6px}
+.eb-row small{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#8C8C8C}
+.eb-pv{margin-top:2px;font-family:'Geist Mono',monospace;font-size:25px;font-weight:500;color:#F0EDE6}
+.eb-od{display:block;height:1.2em;line-height:1.2em;overflow:hidden}.eb-od span{display:block;animation:ebOd 5s cubic-bezier(.5,0,.3,1) infinite}
+@keyframes ebOd{0%,30.5%{transform:translateY(0);opacity:.35}32%{transform:translateY(-1.2em);opacity:1}33.5%{transform:translateY(-2.4em)}35%{transform:translateY(-3.6em)}36.5%,86%{transform:translateY(-4.8em);opacity:1}89%{transform:translateY(-4.8em);opacity:0}90%{transform:translateY(0);opacity:0}91%,100%{transform:translateY(0);opacity:.35}}
+.eb-st{display:grid;margin-top:12px}.eb-st>*{grid-area:1/1}
+.eb-wait{display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:8px;background:#1C1D21;font-size:12px;color:#8C8C8C;animation:ebWait 5s ease-in-out infinite}
+.eb-dots{display:flex;gap:3px}.eb-dots i{width:5px;height:5px;border-radius:50%;background:#8C8C8C;animation:ebDots 1s ease-in-out infinite}.eb-dots i:nth-child(2){animation-delay:.15s}.eb-dots i:nth-child(3){animation-delay:.3s}
+@keyframes ebDots{50%{opacity:.3;transform:translateY(-2px)}}
+@keyframes ebWait{0%,37%{opacity:1}39%,89%{opacity:0}91%,100%{opacity:1}}
+.eb-ver{display:flex;align-items:center;justify-content:space-between;padding:6px 10px;border-radius:8px;background:rgba(59,212,91,.1);box-shadow:inset 0 0 0 1px rgba(59,212,91,.25);font-family:'Geist Mono',monospace;font-size:12px;color:#3BD45B;animation:ebVer 5s ease-in-out infinite}.eb-ver em{font-style:normal;font-weight:700}
+@keyframes ebVer{0%,38%{opacity:0;translate:0 4px}41%,86%{opacity:1;translate:0 0}89%,100%{opacity:0}}
+@keyframes ebLz1_0{0%,12%{scale:0 1;opacity:1;animation-timing-function:cubic-bezier(.2,.7,.4,1)}17%,90%{scale:1 1;opacity:1}91%,100%{scale:1 1;opacity:0}}.eb-lzs0{animation-name:ebLz1_0}
+@keyframes ebGlow_0{0%,16.7%{box-shadow:inset 0 0 0 1px #2A2A2E,0 10px 22px rgba(0,0,0,.5)}18%{box-shadow:inset 0 0 0 1px #3BD45B,0 0 30px rgba(59,212,91,.8),0 10px 22px rgba(0,0,0,.5)}22.5%,91%{box-shadow:inset 0 0 0 1px #3BD45B,0 0 20px rgba(59,212,91,.45),0 10px 22px rgba(0,0,0,.5)}92%,100%{box-shadow:inset 0 0 0 1px #2A2A2E,0 10px 22px rgba(0,0,0,.5)}}.eb-ch0{animation-name:ebFloat,ebGlow_0}
+@keyframes ebLz2_0{0%,27%{scale:1 1;opacity:1;animation-timing-function:cubic-bezier(.5,0,.2,1)}30%{scale:0 1;opacity:1}30.5%,91.9%{scale:0 1;opacity:0}92%,100%{scale:1 1;opacity:1}}.eb-lzc0{animation-name:ebLz2_0}
+@keyframes ebX0{0%,27%{translate:0 0;animation-timing-function:cubic-bezier(.5,0,.2,1)}30%,91.9%{translate:126px 0}92%,100%{translate:0 0}}
+@keyframes ebY0{0%,27%{translate:0 0;scale:1;opacity:1;animation-timing-function:cubic-bezier(.5,0,.2,1)}29.5%{opacity:1}30%{translate:0 158px;scale:.2;opacity:0}91.9%{translate:0 158px;scale:.2;opacity:0}92%{translate:0 0;scale:.85;opacity:0}97%,100%{translate:0 0;scale:1;opacity:1}}
+.eb-mx0{animation-name:ebX0}.eb-my0{animation-name:ebY0}.eb-ch0{transform:translate(-50%,-50%) rotate(-2deg);animation-duration:5.8s,5s;animation-delay:-0.0s,0s}
+@keyframes ebLz1_1{0%,14.6%{scale:0 1;opacity:1;animation-timing-function:cubic-bezier(.2,.7,.4,1)}19.6%,90%{scale:1 1;opacity:1}91%,100%{scale:1 1;opacity:0}}.eb-lzs1{animation-name:ebLz1_1}
+@keyframes ebGlow_1{0%,19.3%{box-shadow:inset 0 0 0 1px #2A2A2E,0 10px 22px rgba(0,0,0,.5)}20.6%{box-shadow:inset 0 0 0 1px #3BD45B,0 0 30px rgba(59,212,91,.8),0 10px 22px rgba(0,0,0,.5)}25.1%,91%{box-shadow:inset 0 0 0 1px #3BD45B,0 0 20px rgba(59,212,91,.45),0 10px 22px rgba(0,0,0,.5)}92%,100%{box-shadow:inset 0 0 0 1px #2A2A2E,0 10px 22px rgba(0,0,0,.5)}}.eb-ch1{animation-name:ebFloat,ebGlow_1}
+@keyframes ebLz2_1{0%,27%{scale:1 1;opacity:1;animation-timing-function:cubic-bezier(.5,0,.2,1)}30%{scale:0 1;opacity:1}30.5%,91.9%{scale:0 1;opacity:0}92%,100%{scale:1 1;opacity:1}}.eb-lzc1{animation-name:ebLz2_1}
+@keyframes ebX1{0%,27%{translate:0 0;animation-timing-function:cubic-bezier(.5,0,.2,1)}30%,91.9%{translate:-126px 0}92%,100%{translate:0 0}}
+@keyframes ebY1{0%,27%{translate:0 0;scale:1;opacity:1;animation-timing-function:cubic-bezier(.5,0,.2,1)}29.5%{opacity:1}30%{translate:0 146px;scale:.2;opacity:0}91.9%{translate:0 146px;scale:.2;opacity:0}92%{translate:0 0;scale:.85;opacity:0}97%,100%{translate:0 0;scale:1;opacity:1}}
+.eb-mx1{animation-name:ebX1}.eb-my1{animation-name:ebY1}.eb-ch1{transform:translate(-50%,-50%) rotate(2deg);animation-duration:6.3s,5s;animation-delay:-1.3s,0s}
+@keyframes ebLz1_2{0%,13.2%{scale:0 1;opacity:1;animation-timing-function:cubic-bezier(.2,.7,.4,1)}18.2%,90%{scale:1 1;opacity:1}91%,100%{scale:1 1;opacity:0}}.eb-lzs2{animation-name:ebLz1_2}
+@keyframes ebGlow_2{0%,17.9%{box-shadow:inset 0 0 0 1px #2A2A2E,0 10px 22px rgba(0,0,0,.5)}19.2%{box-shadow:inset 0 0 0 1px #3BD45B,0 0 30px rgba(59,212,91,.8),0 10px 22px rgba(0,0,0,.5)}23.7%,91%{box-shadow:inset 0 0 0 1px #3BD45B,0 0 20px rgba(59,212,91,.45),0 10px 22px rgba(0,0,0,.5)}92%,100%{box-shadow:inset 0 0 0 1px #2A2A2E,0 10px 22px rgba(0,0,0,.5)}}.eb-ch2{animation-name:ebFloat,ebGlow_2}
+@keyframes ebLz2_2{0%,27%{scale:1 1;opacity:1;animation-timing-function:cubic-bezier(.5,0,.2,1)}30%{scale:0 1;opacity:1}30.5%,91.9%{scale:0 1;opacity:0}92%,100%{scale:1 1;opacity:1}}.eb-lzc2{animation-name:ebLz2_2}
+@keyframes ebX2{0%,27%{translate:0 0;animation-timing-function:cubic-bezier(.5,0,.2,1)}30%,91.9%{translate:0px 0}92%,100%{translate:0 0}}
+@keyframes ebY2{0%,27%{translate:0 0;scale:1;opacity:1;animation-timing-function:cubic-bezier(.5,0,.2,1)}29.5%{opacity:1}30%{translate:0 206px;scale:.2;opacity:0}91.9%{translate:0 206px;scale:.2;opacity:0}92%{translate:0 0;scale:.85;opacity:0}97%,100%{translate:0 0;scale:1;opacity:1}}
+.eb-mx2{animation-name:ebX2}.eb-my2{animation-name:ebY2}.eb-ch2{transform:translate(-50%,-50%) rotate(1deg);animation-duration:6.8s,5s;animation-delay:-2.6s,0s}
+@keyframes ebLz1_3{0%,15.8%{scale:0 1;opacity:1;animation-timing-function:cubic-bezier(.2,.7,.4,1)}20.8%,90%{scale:1 1;opacity:1}91%,100%{scale:1 1;opacity:0}}.eb-lzs3{animation-name:ebLz1_3}
+@keyframes ebGlow_3{0%,20.5%{box-shadow:inset 0 0 0 1px #2A2A2E,0 10px 22px rgba(0,0,0,.5)}21.8%{box-shadow:inset 0 0 0 1px #3BD45B,0 0 30px rgba(59,212,91,.8),0 10px 22px rgba(0,0,0,.5)}26.3%,91%{box-shadow:inset 0 0 0 1px #3BD45B,0 0 20px rgba(59,212,91,.45),0 10px 22px rgba(0,0,0,.5)}92%,100%{box-shadow:inset 0 0 0 1px #2A2A2E,0 10px 22px rgba(0,0,0,.5)}}.eb-ch3{animation-name:ebFloat,ebGlow_3}
+@keyframes ebLz2_3{0%,27%{scale:1 1;opacity:1;animation-timing-function:cubic-bezier(.5,0,.2,1)}30%{scale:0 1;opacity:1}30.5%,91.9%{scale:0 1;opacity:0}92%,100%{scale:1 1;opacity:1}}.eb-lzc3{animation-name:ebLz2_3}
+@keyframes ebX3{0%,27%{translate:0 0;animation-timing-function:cubic-bezier(.5,0,.2,1)}30%,91.9%{translate:134px 0}92%,100%{translate:0 0}}
+@keyframes ebY3{0%,27%{translate:0 0;scale:1;opacity:1;animation-timing-function:cubic-bezier(.5,0,.2,1)}29.5%{opacity:1}30%{translate:0 -134px;scale:.2;opacity:0}91.9%{translate:0 -134px;scale:.2;opacity:0}92%{translate:0 0;scale:.85;opacity:0}97%,100%{translate:0 0;scale:1;opacity:1}}
+.eb-mx3{animation-name:ebX3}.eb-my3{animation-name:ebY3}.eb-ch3{transform:translate(-50%,-50%) rotate(1.5deg);animation-duration:7.3s,5s;animation-delay:-3.9s,0s}
+@keyframes ebLz1_4{0%,13.8%{scale:0 1;opacity:1;animation-timing-function:cubic-bezier(.2,.7,.4,1)}18.8%,90%{scale:1 1;opacity:1}91%,100%{scale:1 1;opacity:0}}.eb-lzs4{animation-name:ebLz1_4}
+@keyframes ebGlow_4{0%,18.5%{box-shadow:inset 0 0 0 1px #2A2A2E,0 10px 22px rgba(0,0,0,.5)}19.8%{box-shadow:inset 0 0 0 1px #3BD45B,0 0 30px rgba(59,212,91,.8),0 10px 22px rgba(0,0,0,.5)}24.3%,91%{box-shadow:inset 0 0 0 1px #3BD45B,0 0 20px rgba(59,212,91,.45),0 10px 22px rgba(0,0,0,.5)}92%,100%{box-shadow:inset 0 0 0 1px #2A2A2E,0 10px 22px rgba(0,0,0,.5)}}.eb-ch4{animation-name:ebFloat,ebGlow_4}
+@keyframes ebLz2_4{0%,27%{scale:1 1;opacity:1;animation-timing-function:cubic-bezier(.5,0,.2,1)}30%{scale:0 1;opacity:1}30.5%,91.9%{scale:0 1;opacity:0}92%,100%{scale:1 1;opacity:1}}.eb-lzc4{animation-name:ebLz2_4}
+@keyframes ebX4{0%,27%{translate:0 0;animation-timing-function:cubic-bezier(.5,0,.2,1)}30%,91.9%{translate:-134px 0}92%,100%{translate:0 0}}
+@keyframes ebY4{0%,27%{translate:0 0;scale:1;opacity:1;animation-timing-function:cubic-bezier(.5,0,.2,1)}29.5%{opacity:1}30%{translate:0 -128px;scale:.2;opacity:0}91.9%{translate:0 -128px;scale:.2;opacity:0}92%{translate:0 0;scale:.85;opacity:0}97%,100%{translate:0 0;scale:1;opacity:1}}
+.eb-mx4{animation-name:ebX4}.eb-my4{animation-name:ebY4}.eb-ch4{transform:translate(-50%,-50%) rotate(-1.5deg);animation-duration:7.8s,5s;animation-delay:-5.2s,0s}
+@keyframes ebLz1_5{0%,17%{scale:0 1;opacity:1;animation-timing-function:cubic-bezier(.2,.7,.4,1)}22%,90%{scale:1 1;opacity:1}91%,100%{scale:1 1;opacity:0}}.eb-lzs5{animation-name:ebLz1_5}
+@keyframes ebGlow_5{0%,21.7%{box-shadow:inset 0 0 0 1px #2A2A2E,0 10px 22px rgba(0,0,0,.5)}23%{box-shadow:inset 0 0 0 1px #3BD45B,0 0 30px rgba(59,212,91,.8),0 10px 22px rgba(0,0,0,.5)}27.5%,91%{box-shadow:inset 0 0 0 1px #3BD45B,0 0 20px rgba(59,212,91,.45),0 10px 22px rgba(0,0,0,.5)}92%,100%{box-shadow:inset 0 0 0 1px #2A2A2E,0 10px 22px rgba(0,0,0,.5)}}.eb-ch5{animation-name:ebFloat,ebGlow_5}
+@keyframes ebLz2_5{0%,27%{scale:1 1;opacity:1;animation-timing-function:cubic-bezier(.5,0,.2,1)}30%{scale:0 1;opacity:1}30.5%,91.9%{scale:0 1;opacity:0}92%,100%{scale:1 1;opacity:1}}.eb-lzc5{animation-name:ebLz2_5}
+@keyframes ebX5{0%,27%{translate:0 0;animation-timing-function:cubic-bezier(.5,0,.2,1)}30%,91.9%{translate:-4px 0}92%,100%{translate:0 0}}
+@keyframes ebY5{0%,27%{translate:0 0;scale:1;opacity:1;animation-timing-function:cubic-bezier(.5,0,.2,1)}29.5%{opacity:1}30%{translate:0 -182px;scale:.2;opacity:0}91.9%{translate:0 -182px;scale:.2;opacity:0}92%{translate:0 0;scale:.85;opacity:0}97%,100%{translate:0 0;scale:1;opacity:1}}
+.eb-mx5{animation-name:ebX5}.eb-my5{animation-name:ebY5}.eb-ch5{transform:translate(-50%,-50%) rotate(1deg);animation-duration:8.3s,5s;animation-delay:-6.5s,0s}
+/*eb-end*/
+/*vg-start*/
+.kc-anims .ba-pan{overflow:clip;overflow-clip-margin:18px;box-shadow:inset 0 0 0 1px rgba(201,150,47,0.35),0 0 26px rgba(231,181,63,0.18),0 0 60px rgba(231,181,63,0.07)}
+.kc-anims .ba-pan::before,.kc-anims .ba-pan::after{content:'';position:absolute;left:-12px;right:-12px;height:68px;box-sizing:border-box;border:12px solid transparent;pointer-events:none;z-index:8;box-shadow:inset 0 0 0 1.5px #FFE3A0;filter:drop-shadow(0 0 3px rgba(255,214,120,0.95)) drop-shadow(0 0 10px rgba(231,181,63,0.7))}
+.kc-anims .ba-pan::before{top:-12px;border-bottom:0;border-radius:34px 34px 0 0;-webkit-mask-image:linear-gradient(180deg,#000 25%,transparent 95%);mask-image:linear-gradient(180deg,#000 25%,transparent 95%)}
+.kc-anims .ba-pan::after{bottom:-12px;border-top:0;border-radius:0 0 34px 34px;-webkit-mask-image:linear-gradient(0deg,#000 25%,transparent 95%);mask-image:linear-gradient(0deg,#000 25%,transparent 95%)}
+.kc-anims .ba-lab{min-height:2em;display:flex;align-items:flex-end;justify-content:center}
+/*vg-end*/
+/*kf-start*/
+.kc-car.kc-anims>div.kf-col{display:block}
+.kf-card{position:relative;box-sizing:border-box;width:100%;min-height:400px;display:flex;flex-direction:column;align-items:flex-start;padding:30px 28px 28px;border-radius:22px;background:radial-gradient(120% 80% at 50% 0%,#17181B,#0C0C0D 70%);box-shadow:inset 0 0 0 1px rgba(201,150,47,0.35),0 0 26px rgba(231,181,63,0.18),0 0 60px rgba(231,181,63,0.07);font-family:'Geist',sans-serif;text-align:left}
+.kf-card::before,.kf-card::after{content:'';position:absolute;left:-12px;right:-12px;height:68px;box-sizing:border-box;border:12px solid transparent;pointer-events:none;box-shadow:inset 0 0 0 1.5px #FFE3A0;filter:drop-shadow(0 0 3px rgba(255,214,120,0.95)) drop-shadow(0 0 10px rgba(231,181,63,0.7))}
+.kf-card::before{top:-12px;border-bottom:0;border-radius:34px 34px 0 0;-webkit-mask-image:linear-gradient(180deg,#000 25%,transparent 95%);mask-image:linear-gradient(180deg,#000 25%,transparent 95%)}
+.kf-card::after{bottom:-12px;border-top:0;border-radius:0 0 34px 34px;-webkit-mask-image:linear-gradient(0deg,#000 25%,transparent 95%);mask-image:linear-gradient(0deg,#000 25%,transparent 95%)}
+.kf-n{font-family:'Geist Mono',monospace;font-size:12px;letter-spacing:.14em;color:#8C7A52}
+.kf-card .kf-n{position:absolute;right:28px;top:32px}
+.kf-ic{width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#F6D27E;background:radial-gradient(closest-side,rgba(231,181,63,.16),rgba(231,181,63,.04));box-shadow:inset 0 0 0 1px rgba(231,181,63,.4),0 0 24px rgba(231,181,63,.2)}
+.kf-ic svg{filter:drop-shadow(0 0 6px rgba(255,214,120,.6))}
+.kf-t{margin:auto 0 0;padding-top:28px;font-family:'Antonio',sans-serif;font-weight:700;font-size:clamp(28px,3vw,36px);line-height:1;text-transform:uppercase;color:#F0EDE6;filter:drop-shadow(0 0 14px rgba(255,232,180,.22)) drop-shadow(0 0 32px rgba(231,181,63,.12))}
+.kf-d{margin:12px 0 0;font-family:'Sora',sans-serif;font-size:15px;font-weight:300;line-height:1.55;color:#B8BBC0}
+.kf-more{display:inline-flex;align-items:center;gap:8px;margin-top:22px;padding:10px 16px;border-radius:999px;font-family:'Geist',sans-serif;font-size:13px;font-weight:600;letter-spacing:.04em;color:#F6D27E;text-decoration:none;box-shadow:inset 0 0 0 1px rgba(231,181,63,.5);transition:background .2s ease,box-shadow .2s ease}
+.kf-more:hover{background:rgba(231,181,63,.12);box-shadow:inset 0 0 0 1px #E7B53F,0 0 18px rgba(231,181,63,.3)}
+.kf-more svg{transition:transform .2s ease}.kf-more:hover svg{transform:translateY(2px)}
+@media (max-width:760px){.kf-card{min-height:340px;padding:24px 22px 22px}.kf-card .kf-n{right:22px;top:26px}.kf-d{font-size:14px}}
+.kf-wrap{width:100%;padding:40px 0 96px;border-top:1px solid rgba(201,150,47,0.22)}
+.kf-head{padding:72px 24px 24px}
+.kf-row{max-width:1240px;margin:0 auto;padding:72px max(24px,env(safe-area-inset-left,0px)) 72px max(24px,env(safe-area-inset-right,0px));box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:88px;scroll-margin-top:40px}
+.kf-row+.kf-row{border-top:1px solid rgba(255,255,255,.05)}
+.kf-row:nth-of-type(even){grid-template-columns:auto minmax(0,1fr)}.kf-row:nth-of-type(even) .kf-txt{order:2}
+.kf-txt{max-width:520px;justify-self:end}.kf-row:nth-of-type(even) .kf-txt{justify-self:start}
+.kf-txt h3{margin:14px 0 0;font-size:clamp(40px,5vw,68px);line-height:.95;text-transform:uppercase;color:#F0EDE6;font-weight:700}
+.kf-txt p{margin:22px 0 0;font-family:'Sora',sans-serif;font-size:18px;font-weight:300;line-height:1.65;color:#B8BBC0}
+.kf-wrap.kc-anims .ba-pan{zoom:1!important}
+.kf-wrap .ba-col{width:auto}
+@media (max-width:900px){.kf-row,.kf-row:nth-of-type(even){grid-template-columns:minmax(0,1fr);gap:36px;padding-top:56px;padding-bottom:56px;justify-items:center;text-align:center}.kf-row:nth-of-type(even) .kf-txt{order:0}.kf-txt,.kf-row:nth-of-type(even) .kf-txt{justify-self:center}.kf-txt p{font-size:16px}.kf-wrap.kc-anims .ba-pan{zoom:.8!important}}
+.kf-row.kf-hl .ba-pan{box-shadow:inset 0 0 0 1px rgba(255,227,160,.8),0 0 40px rgba(231,181,63,.45),0 0 90px rgba(231,181,63,.18)}
+/*kf-end*/
+/*gb-start*/
+.kc-getx{box-shadow:0 0 24px rgba(231,181,63,0.3),0 8px 24px rgba(0,0,0,0.5)}
+.kc-getxin{background:linear-gradient(90deg,#E7B53F,#FFE9A8,#D19B2F);box-shadow:inset 0 0 0 1px rgba(90,55,10,0.9),inset 0 2px 0 1px rgba(255,245,210,0.85),inset 0 5px 5px rgba(255,255,255,0.3),inset 0 -2px 0 1px rgba(255,230,170,0.5),inset 0 -6px 6px rgba(80,45,0,0.3)}
+.kc-getxin>span:first-child,.kc-tpbtn.kc-gold,.kc-gbtn>span:first-child{color:#000;text-shadow:0 1px 0 rgba(255,248,222,0.8),0 -1px 0 rgba(90,55,10,0.35)}
+.kc-getxl{background:none!important;-webkit-mask:none!important;mask:none!important;filter:drop-shadow(0 1px 0 rgba(255,248,222,0.85)) drop-shadow(0 -1px 0 rgba(90,55,10,0.3))}
+.kc-getxl::before{content:'';position:absolute;inset:0;background:#000;-webkit-mask:url(/assets/5e68a724be8add56d51d8b8185a3b9c8.png) center/contain no-repeat;mask:url(/assets/5e68a724be8add56d51d8b8185a3b9c8.png) center/contain no-repeat}
+.kc-gbtn{gap:0}.kc-gbtn>span:first-child{margin-right:-0.22em}.kc-gbtn .kc-getxl{display:inline-block;margin-left:5px;top:3px;width:38px;height:23px}
+.kc-tpbtn.kc-gold.kc-goldsoft{box-shadow:inset 0 0 0 1px rgba(90,55,10,0.9),inset 0 2px 0 1px rgba(255,245,210,0.85),inset 0 5px 5px rgba(255,255,255,0.3),inset 0 -2px 0 1px rgba(255,230,170,0.5),inset 0 -6px 6px rgba(80,45,0,0.3),0 0 24px rgba(231,181,63,0.3),0 8px 24px rgba(0,0,0,0.5)}
+/*gb-end*/
+/*qi-start*/
+.qi-tubes{position:absolute;left:0;top:0;z-index:1;overflow:visible}
+.qi-ray{animation:qiRay 3.2s ease-in-out infinite}.qi-ray1{animation-delay:-.6s}.qi-ray2{animation-delay:-1.3s}.qi-ray3{animation-delay:-1.9s}.qi-ray4{animation-delay:-2.5s}.qi-ray5{animation-delay:-.3s}
+@keyframes qiRay{0%,100%{opacity:.85}}
+.qi-rb{filter:blur(9px)}
+@keyframes qiShot{0%{stroke-dashoffset:100;opacity:0}15%{opacity:1}85%{opacity:1}100%{stroke-dashoffset:-14;opacity:0}}
+@keyframes qiWrap{to{rotate:360deg}}
+.qi-cd{position:absolute;display:flex;flex-direction:column;justify-content:flex-end;width:128px;height:96px;box-sizing:border-box;padding:10px 11px;border-radius:14px;z-index:2;background:rgba(16,16,18,.96);box-shadow:inset 0 0 0 1px #2A2A2E,0 10px 22px rgba(0,0,0,.5);font-family:'Geist',sans-serif;animation:qiPulse 2.4s ease-in-out infinite,qiFl 6s ease-in-out infinite}
+@keyframes qiFl{0%,100%{translate:0 0}30%{translate:3px -6px}65%{translate:-4px 3px}}
+.qi-cd1{animation-delay:-.5s,-1.3s;animation-duration:2.4s,6.8s}.qi-cd2{animation-delay:-1s,-2.6s;animation-duration:2.4s,7.4s}.qi-cd3{animation-delay:-1.5s,-3.9s;animation-duration:2.4s,6.4s}.qi-cd4{animation-delay:-2s,-5.2s;animation-duration:2.4s,7.8s}
+@keyframes qiPulse{0%,100%{box-shadow:inset 0 0 0 1px #2A2A2E,0 0 24px color-mix(in srgb,currentColor 45%,transparent),0 10px 22px rgba(0,0,0,.5)}}
+.qi-cd img{position:absolute;right:8px;top:7px;width:30px;height:40px;object-fit:contain}
+.qi-cd>div:not(.qi-ic){min-width:0;width:100%}
+.qi-cd small{display:block;max-width:72px;font-size:10.5px;color:#8C8C8C;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.qi-cd b{display:block;margin-top:1px;font-family:'Geist Mono',monospace;font-size:14px;font-weight:500;color:#F0EDE6;white-space:nowrap}.qi-cd b em{font-style:normal;font-size:11px}
+.qi-cd svg{display:block;margin-top:2px}
+.qi-ic{position:absolute;right:9px;top:9px;width:28px;height:28px;border-radius:7px;background:#1E1F22;display:flex;align-items:center;justify-content:center;font-family:'Geist Mono',monospace;font-size:12px;color:#8C8C8C}
+.qi-bars{display:flex;align-items:flex-end;gap:3px;height:20px;margin-top:4px}.qi-bars i{width:9px;border-radius:1px;background:#E7B53F;opacity:.85}
+.qi-seg{display:flex;gap:2px;margin-top:4px}.qi-seg i{width:12px;height:6px;border-radius:1px;background:#26262A}.qi-seg i.on{background:#3BD45B}
+.qi-pfp{position:absolute;left:30px;top:32px;width:360px;height:360px;z-index:3;mix-blend-mode:screen}
+.qi-pfp video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;-webkit-mask:radial-gradient(closest-side,#000 70%,transparent);mask:radial-gradient(closest-side,#000 70%,transparent)}
+.qi-aura{position:absolute;left:50%;top:52%;width:220px;height:220px;margin:-110px 0 0 -110px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.55),rgba(255,255,255,0));filter:blur(18px);opacity:.35;animation:qiAura 3s ease-in-out infinite}
+@keyframes qiAura{0%,100%{opacity:.25;scale:.92}50%{opacity:.42;scale:1.04}}
+.qi-out{position:absolute;left:30px;right:30px;top:372px;box-sizing:border-box;padding:12px 13px 13px;border-radius:16px;background:#26272B;box-shadow:0 0 0 1px #33343A,0 18px 40px rgba(0,0,0,.6);z-index:3;font-family:'Geist',sans-serif}
+.qi-out,.qi-typ,.qi-t span,.qi-sub,.qi-row,.qi-msg{animation-duration:6s;animation-timing-function:linear;animation-iteration-count:infinite}
+.qi-out{animation-name:qiOut}
+@keyframes qiOut{0%,25%{opacity:0;transform:translateY(10px) scale(.96)}29%,90%{opacity:1;transform:none}95%,100%{opacity:0;transform:translateY(10px) scale(.96)}}
+.qi-out{box-shadow:0 0 0 1px rgba(255,255,255,.2),0 0 34px rgba(255,255,255,.1),0 18px 40px rgba(0,0,0,.6);animation-timing-function:cubic-bezier(.2,.9,.3,1.1)}
+.qi-bub{position:absolute;left:292px;top:70px;z-index:4;padding:11px 14px;border-radius:18px 18px 18px 5px;background:#26272B;box-shadow:0 0 0 1px rgba(255,255,255,.2),0 0 26px rgba(255,255,255,.14),0 12px 26px rgba(0,0,0,.55);animation:qiBub 6s linear infinite}
+.qi-bub .qi-dots{padding:0;background:none;gap:6px}.qi-bub .qi-dots i{width:9px;height:9px;background:#DBDEE1}
+@keyframes qiBub{0%{opacity:0;transform:scale(.6)}4%,23%{opacity:1;transform:none}27%,100%{opacity:0;transform:scale(.6)}}
+.qi-mh{display:flex;align-items:center;gap:6px;margin-bottom:9px}.qi-mh b{color:#F2F3F5;font-size:13px;font-weight:600}.qi-mh i{font-style:normal;font-size:8.5px;font-weight:700;padding:1px 5px;border-radius:3px;background:#5865F2;color:#fff}.qi-mh small{font-size:10px;color:#949BA4}
+.qi-av{width:24px;height:24px;border-radius:50%;background:#000;overflow:hidden;display:flex;align-items:center;justify-content:center}.qi-av img{width:118%;height:118%;object-fit:contain}
+.qi-body{display:grid}.qi-body>*{grid-area:1/1}
+.qi-typ{align-self:start;display:flex;align-items:center;gap:8px;font-size:12px;font-style:italic;color:#949BA4;animation-name:qiTyp}
+.qi-dots{display:flex;gap:3px;padding:5px 7px;border-radius:9px;background:#1E1F22}.qi-dots i{width:5px;height:5px;border-radius:50%;background:#949BA4;animation:qiDots 1s ease-in-out infinite}.qi-dots i:nth-child(2){animation-delay:.15s}.qi-dots i:nth-child(3){animation-delay:.3s}
+@keyframes qiDots{50%{opacity:.3;transform:translateY(-2px)}}
+@keyframes qiTyp{0%,25%{opacity:1}27%,94%{opacity:0}97%,100%{opacity:1}}
+.qi-msg{animation-name:qiMsg}
+@keyframes qiMsg{0%,26%{opacity:0}27%,90%{opacity:1}94%,100%{opacity:0}}
+.qi-t{font-size:14px;font-weight:700;color:#F2F3F5}
+.qi-t span{display:inline-block;white-space:nowrap;animation-name:qiType;animation-timing-function:steps(21,end)}
+@keyframes qiType{0%,27%{clip-path:inset(0 100% 0 0)}40%,100%{clip-path:inset(0 0 0 0)}}
+.qi-sub{margin-top:3px;font-size:11px;color:#949BA4;animation-name:qiSub}
+@keyframes qiSub{0%,41%{opacity:0}44%,100%{opacity:1}}
+.qi-row{display:flex;align-items:center;gap:9px;margin-top:8px;padding:6px 8px;border-radius:9px;background:#1E1F22;box-shadow:inset 0 0 0 1px rgba(59,212,91,.25)}
+.qi-row img{width:30px;height:38px;object-fit:contain;flex:none}
+.qi-rn{flex:1;min-width:0}.qi-rn b{display:block;font-size:12px;font-weight:600;color:#F2F3F5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.qi-rn small{display:block;margin-top:2px;font-family:'Geist Mono',monospace;font-size:10.5px;color:#949BA4}
+.qi-row em{font-style:normal;font-family:'Geist Mono',monospace;font-size:11px;font-weight:600;padding:3px 7px;border-radius:5px;color:#3BD45B;background:rgba(59,212,91,.14)}
+.qi-row0{animation-name:qiR0}.qi-row1{animation-name:qiR1}
+@keyframes qiR0{0%,46%{opacity:0;translate:0 6px}50%,100%{opacity:1;translate:0 0}}
+@keyframes qiR1{0%,53%{opacity:0;translate:0 6px}57%,100%{opacity:1;translate:0 0}}
+.ba-pan[aria-label^="AI insight"] .ba-stage{transform:none!important;zoom:.783;left:58px;top:33px}
+/*qi-end*/
+/*tg-start*/
+.kc-tagl{margin:18px 0 0;position:relative;z-index:1;font-family:'Geist',sans-serif;font-weight:700;font-size:clamp(12px,1.5vw,17px);letter-spacing:.3em;text-transform:uppercase;line-height:1.4;background:linear-gradient(180deg,#FFFFFF,#BFC4C9 60%,#8E959B);-webkit-background-clip:text;background-clip:text;color:transparent;padding-left:.3em}
+#top .kc-tagl{filter:drop-shadow(0 0 12px rgba(255,255,255,.12))}
+/*tg-end*/
+/*cd-start*/
+.kc-tpe .kc-tph,.kc-getcard .kc-tph{display:flex!important;align-items:center;justify-content:space-between;width:100%;align-self:stretch;box-sizing:border-box}
+.kc-tpe .kc-tph .kc-exwrap,.kc-getcard .kc-tph .kc-exwrap{margin-left:auto!important;left:0!important}
+/*cd-end*/
+/*rk-start*/
+.rk-mon{position:absolute;left:50px;right:50px;top:30px;padding:12px 14px 10px;border-radius:16px;background:rgba(18,18,20,.97);box-shadow:0 0 0 1px #33343A,0 18px 40px rgba(0,0,0,.6);z-index:3;font-family:'Geist',sans-serif;animation:rkFloat 6.5s ease-in-out infinite}
+@keyframes rkFloat{0%,100%{translate:0 0}50%{translate:0 -4px}}
+.rk-hd{display:flex;align-items:center;gap:7px;font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:#8C8C8C;margin-bottom:8px}.rk-hd span{margin-left:auto;font-size:9px;font-weight:700;color:#F0505B}
+.rk-live{width:6px;height:6px;border-radius:50%;background:#F0505B;animation:rkBlink 1.6s ease-in-out infinite}@keyframes rkBlink{50%{opacity:.25}}
+.rk-rows{position:relative}
+.rk-row{position:relative;display:flex;align-items:center;justify-content:space-between;height:38px;padding:0 10px;border-radius:9px;z-index:1}
+.rk-row img{width:auto;opacity:.95}
+.rk-st{display:grid;align-items:center;justify-items:end;font-family:'Geist Mono',monospace;font-size:11px}.rk-st>em{grid-area:1/2;font-style:normal}.rk-st>i{grid-area:1/1;width:6px;height:6px;border-radius:50%;background:#4A4D55;margin-right:7px}
+.rk-st{grid-template-columns:auto auto}
+.rk-oos{color:#6E6E6E}.rk-ins{color:#3BD45B;font-weight:600;opacity:0}
+.rk-scan{position:absolute;left:0;right:0;top:0;height:38px;border-radius:9px;background:linear-gradient(90deg,rgba(255,255,255,.02),rgba(255,255,255,.07),rgba(255,255,255,.02));box-shadow:inset 0 0 0 1px rgba(255,255,255,.06);z-index:0}
+.rk-jb{animation-name:rkJb}.rk-jb .rk-oos{animation-name:rkOos}.rk-jb .rk-ins{animation-name:rkIns}.rk-jb .rk-st>i{animation-name:rkDot}
+.rk-scan,.rk-jb,.rk-jb .rk-oos,.rk-jb .rk-ins,.rk-jb .rk-st>i,.rk-lzi,.rk-wait,.rk-alert,.rk-card,.rk-row2 img,.rk-buy{animation-duration:5s;animation-timing-function:linear;animation-iteration-count:infinite}
+.rk-scan{animation-name:rkScan}
+@keyframes rkScan{0%{translate:0 0;opacity:1;animation-timing-function:ease-in-out}5%{translate:0 38px;animation-timing-function:ease-in-out}10%{translate:0 76px;animation-timing-function:ease-in-out}12%,86%{translate:0 76px;opacity:0}88%{translate:0 0;opacity:0}92%,100%{translate:0 0;opacity:1}}
+@keyframes rkJb{0%,11%{background:transparent;box-shadow:none}12%{background:rgba(59,212,91,.22);box-shadow:inset 0 0 0 1px #3BD45B,0 0 26px rgba(59,212,91,.55)}18%,86%{background:rgba(59,212,91,.1);box-shadow:inset 0 0 0 1px rgba(59,212,91,.55),0 0 14px rgba(59,212,91,.25)}90%,100%{background:transparent;box-shadow:none}}
+@keyframes rkOos{0%,11%{opacity:1}12%,88%{opacity:0}90%,100%{opacity:1}}
+@keyframes rkIns{0%,11%{opacity:0}12%,88%{opacity:1}90%,100%{opacity:0}}
+@keyframes rkDot{0%,11%{background:#4A4D55;box-shadow:none}12%,88%{background:#3BD45B;box-shadow:0 0 8px #3BD45B}90%,100%{background:#4A4D55;box-shadow:none}}
+.rk-lz{position:absolute;left:209px;top:278px;width:3px;height:52px;z-index:2}
+.rk-lzi{position:absolute;inset:0;border-radius:2px;background:linear-gradient(180deg,#B6FFC4,#3BD45B 60%,rgba(59,212,91,.3));box-shadow:0 0 6px #3BD45B,0 0 14px rgba(59,212,91,.6);transform-origin:50% 0;animation-name:rkLz}
+@keyframes rkLz{0%,15%{scale:1 0;opacity:1;animation-timing-function:cubic-bezier(.2,.7,.4,1)}22%,86%{scale:1 1;opacity:1}88%,100%{scale:1 1;opacity:0}}
+.rk-card{position:absolute;left:50px;right:50px;top:330px;height:118px;box-sizing:border-box;border-radius:16px;background:rgba(18,18,20,.97);z-index:3;display:grid;font-family:'Geist',sans-serif;animation-name:rkCard}
+.rk-card>*{grid-area:1/1}
+@keyframes rkCard{0%,29%{transform:scale(1);filter:brightness(1);box-shadow:0 0 0 0 rgba(59,212,91,0),0 0 0 1px #33343A,0 18px 40px rgba(0,0,0,.6);animation-timing-function:cubic-bezier(.85,0,1,1)}32%{transform:scale(1.12);filter:brightness(1.8);box-shadow:0 0 0 0 rgba(59,212,91,.9),0 0 60px rgba(59,212,91,.7),0 0 0 1px #33343A,0 18px 40px rgba(0,0,0,.6);animation-timing-function:linear}32.8%{transform:scale(1.12) translate(5px,-3px);filter:brightness(1.5)}33.6%{transform:scale(1.12) translate(-4px,3px);filter:brightness(1.3)}34.4%{transform:scale(1.12) translate(3px,2px);filter:brightness(1.15)}35.2%{transform:scale(1.12) translate(-2px,-1px);filter:brightness(1.05)}36%{transform:scale(1.12);filter:brightness(1);box-shadow:0 0 0 14px rgba(59,212,91,.35),0 0 30px rgba(59,212,91,.3),0 0 0 1px #33343A,0 18px 40px rgba(0,0,0,.6);animation-timing-function:ease-out}42%,86%{transform:scale(1.12);filter:brightness(1);box-shadow:0 0 0 28px rgba(59,212,91,0),0 0 0 rgba(59,212,91,0),0 0 0 1px #33343A,0 18px 40px rgba(0,0,0,.6)}90%,100%{transform:scale(1);filter:brightness(1);box-shadow:0 0 0 0 rgba(59,212,91,0),0 0 0 1px #33343A,0 18px 40px rgba(0,0,0,.6)}}
+.rk-wait{align-self:center;justify-self:center;display:flex;align-items:center;gap:8px;font-size:12px;color:#8C8C8C;animation-name:rkWait}
+.rk-dots{display:flex;gap:3px}.rk-dots i{width:5px;height:5px;border-radius:50%;background:#8C8C8C;animation:rkDots 1s ease-in-out infinite}.rk-dots i:nth-child(2){animation-delay:.15s}.rk-dots i:nth-child(3){animation-delay:.3s}
+@keyframes rkDots{50%{opacity:.3;transform:translateY(-2px)}}
+@keyframes rkWait{0%,28%{opacity:1}30%,90%{opacity:0}92%,100%{opacity:1}}
+.rk-alert{padding:11px 14px 12px;animation-name:rkAlert}
+@keyframes rkAlert{0%,29%{opacity:0}31%,86%{opacity:1}89%,100%{opacity:0}}
+.rk-ah{display:flex;align-items:center;gap:7px;font-size:10.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:#8C8C8C}.rk-ah i{width:6px;height:6px;border-radius:50%;background:#3BD45B;box-shadow:0 0 6px #3BD45B}
+.rk-row2{display:flex;align-items:center;gap:12px;margin-top:6px}
+.rk-row2 img{width:62px;height:62px;object-fit:contain;filter:drop-shadow(0 6px 10px rgba(0,0,0,.6));animation-name:rkImg;animation-timing-function:cubic-bezier(.2,.9,.3,1.12)}
+@keyframes rkImg{0%,30%{opacity:0;scale:.4}35%,86%{opacity:1;scale:1}89%,100%{opacity:0;scale:.9}}
+.rk-ins2{font-family:'Antonio',sans-serif;font-weight:700;font-size:20px;line-height:1;letter-spacing:.02em;color:#3BD45B;text-shadow:0 0 14px rgba(59,212,91,.45)}
+.rk-nm{margin-top:4px;font-size:13px;font-weight:600;color:#F0EDE6}
+.rk-pr{margin-top:2px;font-family:'Geist Mono',monospace;font-size:15px;color:#F0EDE6}
+.rk-buy{position:absolute;right:14px;bottom:12px;padding:5px 12px;border-radius:999px;background:#3BD45B;color:#04130A;font-size:10px;font-weight:700;letter-spacing:.1em;animation-name:rkBuy}
+@keyframes rkBuy{0%,36%{scale:1;box-shadow:0 0 0 0 rgba(59,212,91,0)}40%{scale:1.12;box-shadow:0 0 0 6px rgba(59,212,91,.35)}46%,100%{scale:1;box-shadow:0 0 0 12px rgba(59,212,91,0)}}
+/*rk-end*/
+/*stg-start*/
+.kc-anims .ba-pan{height:560px!important}
+.kc-anims .ba-stage{position:absolute;left:0;top:0;width:420px;height:720px;transform-origin:50% 0;pointer-events:none}
+.kc-anims .ba-desc{bottom:22px!important;padding-top:14px!important;font-size:16.5px!important;line-height:1.55!important}
+.kc-anims .ba-lab,#top h1,#top h2,section h2,.kc-goth{filter:drop-shadow(0 0 14px rgba(255,232,180,.22)) drop-shadow(0 0 32px rgba(231,181,63,.12))}
+/*stg-end*/
+/*sh-start*/
+.kc-exg3{opacity:1}.kc-exg4{opacity:.72}
+.kc-exbig .kc-exg3{filter:blur(14px) brightness(2.6)}.kc-exbig .kc-exg4{filter:blur(30px) brightness(2.6)}
+/*sh-end*/
+/*tk-start*/
+.kc-tpl li{display:flex;align-items:center;white-space:nowrap}
+.kc-tpl li:not(.kc-tpmore):before{content:'';flex:none;width:13px;height:13px;margin-right:7px;background:currentColor;color:#E7B53F;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/contain no-repeat;filter:drop-shadow(0 0 4px rgba(231,181,63,.55))}
+.kc-tpl li:not(.kc-tpmore){color:#C9C9C9}
+.kc-tpl li:not(.kc-tpmore):before{background:#E7B53F}
+/*tk-end*/
+/*gd-start*/
+.kc-getx{box-shadow:0 0 18px rgba(231,170,60,.3),0 6px 16px rgba(0,0,0,.4)!important;border-radius:999px}
+.kc-getxin,.kc-tpbtn.kc-gold,.kc-tpbtn.kc-gold.kc-goldsoft{background:linear-gradient(180deg,#F6DC94 0%,#EDC566 28%,#E2AE45 55%,#D69A38 78%,#E9C06A 100%)!important;box-shadow:inset 0 0 6px 1px rgba(255,240,200,.55),inset 0 1px 0 rgba(255,246,214,.6)!important;color:#9A6418!important}
+.kc-tpbtn.kc-gold,.kc-tpbtn.kc-gold.kc-goldsoft{box-shadow:inset 0 0 6px 1px rgba(255,240,200,.55),inset 0 1px 0 rgba(255,246,214,.6),0 0 18px rgba(231,170,60,.3),0 6px 16px rgba(0,0,0,.4)!important}
+.kc-segb[data-kcsel="ex"][aria-pressed="true"]{background:linear-gradient(180deg,#F6DC94 0%,#EDC566 28%,#E2AE45 55%,#D69A38 78%,#E9C06A 100%)!important;box-shadow:inset 0 0 6px 1px rgba(255,240,200,.55),inset 0 1px 0 rgba(255,246,214,.6),0 0 14px rgba(231,181,63,.25)!important}
+.kc-getxin>span:first-child,.kc-tpbtn.kc-gold,.kc-gbtn>span:first-child,.kc-cmpj .kc-getxin>span:first-child{color:#9A6418!important;text-shadow:0 0 1px rgba(255,255,255,.2)!important}
+.kc-getxl,.kc-segx{filter:drop-shadow(0 0 1px rgba(255,255,255,.2))!important}
+.kc-getxl::before,.kc-segx::before{background:#9A6418!important}
+@media (hover:hover){.kc-getx:hover .kc-getxin,.kc-tpbtn.kc-gold:hover{filter:brightness(1.05)}}
+.kc-hex{position:relative;display:inline-block;width:60px;height:36px;flex:none;top:4px}
+.kc-hex span{position:absolute;inset:0;background:#fff;-webkit-mask:url(/assets/5e68a724be8add56d51d8b8185a3b9c8.png) center/contain no-repeat;mask:url(/assets/5e68a724be8add56d51d8b8185a3b9c8.png) center/contain no-repeat}
+.kc-hex{filter:drop-shadow(0 0 6px rgba(255,255,255,.45)) drop-shadow(0 0 16px rgba(255,255,255,.18))}
+@media (max-width:760px){.kc-hex{width:46px;height:28px}}
+.kc-segb{width:124px;min-width:0!important;padding:0!important;box-sizing:border-box}@media (max-width:420px){.kc-segb{width:104px}}
+.kc-getxin>span:first-child,.kc-tpbtn.kc-gold>span,.kc-gbtn>span:first-child,.kc-cmpj .kc-getxin>span:first-child{background:linear-gradient(180deg,#4C2A04,#2C1801);-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;text-shadow:none!important}
+.kc-tpbtn.kc-gold{text-shadow:none!important}
+.kc-getxl::before,.kc-segx::before{background:linear-gradient(180deg,#4C2A04,#2C1801)!important}
+.kc-getxl,.kc-segx{filter:none!important}
+/*gd-end*/
+/*cb-start*/
+.kc-tpe::before,.kc-tpe::after,.kc-getcard::before,.kc-getcard::after{box-shadow:inset 0 0 0 1.5px rgba(255,227,160,.75),inset 0 0 14px -2px rgba(231,181,63,.35)!important;filter:drop-shadow(0 0 6px rgba(255,214,120,.35)) drop-shadow(0 0 22px rgba(231,181,63,.28))!important}
+.kc-tpe{box-shadow:inset 0 0 0 1.5px rgba(201,150,47,.8),0 0 30px rgba(217,165,53,.12),0 10px 28px rgba(0,0,0,.5)!important}
+/*cb-end*/
 </style>
 
 <style>html,a,button,[role="button"]{touch-action:manipulation}</style>
@@ -619,7 +982,7 @@ html{scroll-behavior:smooth}
 <a href="#exreviews" class="kc-cap" style="font-family: 'Sora', sans-serif; font-weight: 400; text-decoration: none; padding: 14px 0">Reviews</a>
 <a href="#faq" class="kc-cap" style="font-family: 'Sora', sans-serif; font-weight: 400; text-decoration: none; padding: 14px 0">FAQ</a>
 </nav>
-<a href="https://kanto-checkout.kantocapitalbusiness.workers.dev/join" class="kc-getx" aria-label="Join EX"><span class="kc-getxin"><span>Join</span><span class="kc-getxl" aria-hidden="true"></span></span></a>
+<a href="https://kanto-checkout.kantocapitalbusiness.workers.dev/join" class="kc-hex" aria-label="Unlock EX"><span></span></a>
 </div>
 </header>
 
@@ -627,14 +990,13 @@ html{scroll-behavior:smooth}
 <section id="top" style="position: relative; border-bottom: 1px solid rgba(201,150,47,0.22)">
 <div style="max-width: 1240px; margin: 0 auto; padding: 110px 24px 110px; box-sizing: border-box; text-align: center">
 <div class="kc-fu" style="display: flex; justify-content: center; position: relative; left: -12px; z-index: 2; animation-delay: 0.1s"><span class="kc-exwrap kc-exbig" role="img" aria-label="EX"><span class="kc-exg2"><span class="kc-exlogo"><span class="kc-exfill"></span></span></span><span class="kc-exg"><span class="kc-exlogo"><span class="kc-exfill"></span></span></span><span class="kc-exlogo"><span class="kc-exfill"></span></span><span class="kc-exlogo"><span class="kc-exsh"></span></span><span class="kc-exg3"><span class="kc-exlogo"><span class="kc-exfill kc-exhi"></span></span></span><span class="kc-exg4"><span class="kc-exlogo"><span class="kc-exfill kc-exhi"></span></span></span><span class="kc-exg5"><span class="kc-exlogo"><span class="kc-exfill kc-exhi"></span></span></span><span class="kc-exg6"><span class="kc-exlogo"><span class="kc-exfill kc-exhi"></span></span></span><span class="kc-exring"></span></span></div>
-<h1 class="kc-cond kc-fu" style="margin: 6px 0 0; position: relative; z-index: 1; font-family: 'Antonio', sans-serif; letter-spacing: 0; font-size: clamp(70px, 13vw, 190px); line-height: 0.95; color: #F0EDE6; animation-delay: 0.4s"><span style="font-size: 0.68em">INVESTING</span><br><span class="kc-silver">WITHOUT LIMITS</span></h1>
-<p class="kc-fu" style="margin: 26px auto 0; max-width: 100%; font-family: 'Sora', sans-serif; font-weight: 300; font-size: clamp(12.5px, 1.2vw, 14.5px); line-height: 1.85; letter-spacing: 0.01em; color: #CFCFCF; text-align: center; text-wrap: pretty; animation-delay: 0.7s">Be a part of Australia's newest premium Pokémon investing infrastructure.<br>Every tool you could ever need to maximize your gains included.</p>
+<h1 class="kc-fu kc-tagl" style="animation-delay: 0.4s">The ultimate investing tool</h1>
 <div id="get" class="kc-fu" style="margin-top: 26px; display: flex; flex-direction: column; align-items: center; animation-delay: 1.1s">
 <div class="kc-tpane kc-tpe kc-getcard">
 <div class="kc-tph">Kanto<span class="kc-exwrap" role="img" aria-label="EX"><span class="kc-exg2"><span class="kc-exlogo"><span class="kc-exfill"></span></span></span><span class="kc-exg"><span class="kc-exlogo"><span class="kc-exfill"></span></span></span><span class="kc-exlogo"><span class="kc-exfill"></span></span><span class="kc-exlogo"><span class="kc-exsh"></span></span><span class="kc-exg3"><span class="kc-exlogo"><span class="kc-exfill kc-exhi"></span></span></span><span class="kc-exg4"><span class="kc-exlogo"><span class="kc-exfill kc-exhi"></span></span></span><span class="kc-exg5"><span class="kc-exlogo"><span class="kc-exfill kc-exhi"></span></span></span><span class="kc-exg6"><span class="kc-exlogo"><span class="kc-exfill kc-exhi"></span></span></span><span class="kc-exring"></span></span></div>
 <span class="kc-tptrial"><i class="kc-tdot" aria-hidden="true"></i>7 days free</span>
 <div class="kc-tpprice"><small>then</small>$8.99<small>/ week</small></div>
-<a href="https://kanto-checkout.kantocapitalbusiness.workers.dev/join" class="kc-tpbtn kc-gold kc-goldsoft" aria-label="Join EX">Join</a>
+<a href="https://kanto-checkout.kantocapitalbusiness.workers.dev/join" class="kc-tpbtn kc-gold kc-goldsoft kc-gbtn" aria-label="Unlock EX"><span>Unlock</span></a>
 <span class="kc-buynote" style="display: block">Cancel anytime</span>
 </div>
 <a href="#included" class="kc-disc"><span>Discover EX</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a>
@@ -871,95 +1233,277 @@ html{scroll-behavior:smooth}
 <div class="kc-cap" style="font-family: 'Sora', sans-serif; font-weight: 400; color: #C9A45A; text-align: center">What you get</div>
 <h2 class="kc-goth kc-silver" style="margin: 18px 0 56px; font-size: clamp(48px, 7vw, 96px); line-height: 0.95; text-align: center">Everything in EX.</h2>
 <div class="kc-carw kc-anw"><button type="button" class="kc-carbtn" data-kccar="-1" aria-label="Previous"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></button><div class="kc-car kc-anims" id="kcCar">
-<div class="ba-col">
-<div class="ba-lab">Advanced AI insights.</div>
-<div class="ba-pan" role="img" aria-label="AI insight reading charts, writing a breakdown and generating a chart image">
-<div class="ai-user"><span class="ai-av">K</span>INSIGHT<span class="ai-bot">BOT</span><em>now</em></div>
-<div class="ai-wrap">
-<div class="ai-charts">
-<div class="ai-ch"><small>Chaos Rising ETB</small><svg viewBox="0 0 160 54" preserveAspectRatio="none" aria-hidden="true"><path class="ai-ln" d="M0 8 L18 12 L30 10 L44 20 L58 18 L72 26 L88 24 L102 32 L118 30 L132 38 L146 36 L160 44"></path></svg><div class="ai-pr">A$110.00<i>▼ 28%</i></div></div>
-<div class="ai-ch"><small>Twilight Masquerade ETB</small><svg viewBox="0 0 160 54" preserveAspectRatio="none" aria-hidden="true"><path class="ai-ln" d="M0 14 L16 12 L30 18 L46 16 L60 22 L76 20 L92 26 L108 24 L122 30 L138 28 L160 34"></path></svg><div class="ai-pr">A$209.95<i>▼ 11%</i></div></div>
+<div class="kf-col"><div class="kf-card"><span class="kf-n">01</span><span class="kf-ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg></span><h3 class="kf-t">Advanced AI insights.</h3><p class="kf-d">AI reads every market signal and flags undervalued items the moment they appear.</p><a href="#f-insight" class="kf-more">Read more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a></div></div>
+<div class="kf-col"><div class="kf-card"><span class="kf-n">02</span><span class="kf-ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16l-3-2-3 2-2-2-2 2-3-2-3 2z"/><path d="M8 9h8M8 13h5"/></svg></span><h3 class="kf-t">Instant eBay sale data.</h3><p class="kf-d">Real sold prices for any product in seconds, averaged from recent eBay sales.</p><a href="#f-ebay" class="kf-more">Read more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a></div></div>
+<div class="kf-col"><div class="kf-card"><span class="kf-n">03</span><span class="kf-ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1112 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10 20a2 2 0 004 0"/></svg></span><h3 class="kf-t">Immediate restock alerts.</h3><p class="kf-d">Get pinged the second sealed stock drops at major Aussie retailers.</p><a href="#f-restock" class="kf-more">Read more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a></div></div>
+<div class="kf-col"><div class="kf-card"><span class="kf-n">04</span><span class="kf-ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></svg></span><h3 class="kf-t">Custom profiles.</h3><p class="kf-d">Show off your collection, links and seller rating with a verified EX profile.</p><a href="#f-profiles" class="kf-more">Read more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a></div></div>
+<div class="kf-col"><div class="kf-card"><span class="kf-n">05</span><span class="kf-ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0z"/><path d="M7 6H4a3 3 0 003 4M17 6h3a3 3 0 01-3 4"/></svg></span><h3 class="kf-t">Set leaderboards.</h3><p class="kf-d">Every set ranked by total card value, updated daily.</p><a href="#f-leaderboards" class="kf-more">Read more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a></div></div>
+<div class="kf-col"><div class="kf-card"><span class="kf-n">06</span><span class="kf-ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12l-8 8-9-9V3h8z"/><circle cx="7.5" cy="7.5" r="1.5"/><path d="M14 10l3 3M17 10v3h-3"/></svg></span><h3 class="kf-t">Undervalued items.</h3><p class="kf-d">Products trading below their value, flagged before they move.</p><a href="#f-undervalued" class="kf-more">Read more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a></div></div>
+<div class="kf-col"><div class="kf-card"><span class="kf-n">07</span><span class="kf-ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 109 9h-9z"/><path d="M15 3.5A9 9 0 0120.5 9H15z"/></svg></span><h3 class="kf-t">Sync Collectr.</h3><p class="kf-d">Link your Collectr and see your whole portfolio broken down by set.</p><a href="#f-collectr" class="kf-more">Read more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a></div></div>
+</div><button type="button" class="kc-carbtn" data-kccar="1" aria-label="Next"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"></path></svg></button></div>
+</section>
+<section id="compare" style="max-width: 1240px; margin: 0 auto; padding: 112px 24px 128px; box-sizing: border-box">
+<div style="margin-bottom: 40px; text-align: center">
+<h2 class="kc-goth kc-silver" style="margin: 0; font-size: clamp(48px, 7vw, 96px); line-height: 0.95">Compare.</h2>
 </div>
-<div class="ai-load"><span class="ai-orb"></span><span>Analysing the market</span><span class="ai-bar"></span></div>
-<div class="ai-txt">
-<span class="ai-t ai-t1">Is Chaos Rising the next Twilight?</span>
-</div>
-<div class="ai-gen">
-<div class="ai-genimg">
-<div><svg class="ai-prod" viewBox="0 0 64 72" aria-hidden="true"><polygon points="46,8 58,2 58,62 46,70" fill="#1B2E7A" opacity="0.55"></polygon><polygon points="6,8 18,2 58,2 46,8" fill="#3E7BFA" opacity="0.75"></polygon><rect x="6" y="8" width="40" height="62" rx="2" fill="#3E7BFA"></rect><polygon points="6,40 46,26 46,70 6,70" fill="#1B2E7A" opacity="0.45"></polygon><rect x="6" y="44" width="40" height="9" fill="#9BE0FF" opacity="0.85"></rect><circle cx="26" cy="28" r="10" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity="0.9"></circle><path d="M26 21 L28.5 26 L34 26.5 L30 30 L31.3 35.5 L26 32.5 L20.7 35.5 L22 30 L18 26.5 L23.5 26 Z" fill="#FFFFFF" opacity="0.9"></path></svg><svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 6 L20 10 L35 9 L50 18 L65 20 L80 28 L100 34" fill="none" stroke="#ED4245" stroke-width="2"></path></svg></div>
-<div><svg class="ai-prod" viewBox="0 0 64 72" aria-hidden="true"><polygon points="46,8 58,2 58,62 46,70" fill="#0E5F55" opacity="0.55"></polygon><polygon points="6,8 18,2 58,2 46,8" fill="#2FC79B" opacity="0.75"></polygon><rect x="6" y="8" width="40" height="62" rx="2" fill="#2FC79B"></rect><polygon points="6,40 46,26 46,70 6,70" fill="#0E5F55" opacity="0.45"></polygon><rect x="6" y="44" width="40" height="9" fill="#F4E36A" opacity="0.85"></rect><circle cx="26" cy="28" r="10" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity="0.9"></circle><path d="M26 21 L28.5 26 L34 26.5 L30 30 L31.3 35.5 L26 32.5 L20.7 35.5 L22 30 L18 26.5 L23.5 26 Z" fill="#FFFFFF" opacity="0.9"></path></svg><svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 10 L20 9 L35 14 L50 13 L65 19 L80 22 L100 26" fill="none" stroke="#ED4245" stroke-width="2"></path></svg></div>
-</div>
-<div class="ai-noise"></div>
-<div class="ai-genlab">Generating image…</div>
-</div>
-<div class="ai-foot">
-<div class="ai-btns"><span>Chaos Rising <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg></span><span>Twilight Masquerade <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg></span></div>
-</div>
+<div class="kc-cmptw"><table class="kc-cmp">
+<thead><tr><th scope="col"><span class="kc-cmph">Features</span></th><th scope="col" class="kc-cmpb">Base</th><th scope="col" class="kc-cmpe"><span class="kc-exwrap kc-excmp" role="img" aria-label="EX"><span class="kc-exg2"><span class="kc-exlogo"><span class="kc-exfill"></span></span></span><span class="kc-exg"><span class="kc-exlogo"><span class="kc-exfill"></span></span></span><span class="kc-exlogo"><span class="kc-exfill"></span></span><span class="kc-exlogo"><span class="kc-exsh"></span></span><span class="kc-exg3"><span class="kc-exlogo"><span class="kc-exfill kc-exhi"></span></span></span><span class="kc-exg4"><span class="kc-exlogo"><span class="kc-exfill kc-exhi"></span></span></span><span class="kc-exg5"><span class="kc-exlogo"><span class="kc-exfill kc-exhi"></span></span></span><span class="kc-exg6"><span class="kc-exlogo"><span class="kc-exfill kc-exhi"></span></span></span><span class="kc-exring"></span></span></th></tr></thead>
+<tbody><tr><th scope="row">Set info &amp; rankings</th><td class="kc-cmpb"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td><td class="kc-cmpe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td></tr><tr><th scope="row">Community chat</th><td class="kc-cmpb"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td><td class="kc-cmpe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td></tr><tr><th scope="row">Essential buys</th><td class="kc-cmpb"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td><td class="kc-cmpe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td></tr><tr><th scope="row">Marketplace</th><td class="kc-cmpb"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td><td class="kc-cmpe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td></tr><tr><th scope="row">AI market analysis</th><td class="kc-cmpb"><span class="kc-cmpno" aria-label="Not included">–</span></td><td class="kc-cmpe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td></tr><tr><th scope="row">Online restock alerts</th><td class="kc-cmpb"><span class="kc-cmpno" aria-label="Not included">–</span></td><td class="kc-cmpe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td></tr><tr><th scope="row">In-store info</th><td class="kc-cmpb"><span class="kc-cmpno" aria-label="Not included">–</span></td><td class="kc-cmpe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td></tr><tr><th scope="row">Customisable alerts</th><td class="kc-cmpb"><span class="kc-cmpno" aria-label="Not included">–</span></td><td class="kc-cmpe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td></tr><tr><th scope="row">eBay sale analysis</th><td class="kc-cmpb"><span class="kc-cmpno" aria-label="Not included">–</span></td><td class="kc-cmpe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td></tr><tr><th scope="row">Undervalued items</th><td class="kc-cmpb"><span class="kc-cmpno" aria-label="Not included">–</span></td><td class="kc-cmpe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td></tr><tr><th scope="row">Profile customisation</th><td class="kc-cmpb"><span class="kc-cmpno" aria-label="Not included">–</span></td><td class="kc-cmpe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td></tr></tbody>
+</table></div>
+<div style="display: flex; justify-content: center; margin-top: 40px"><a href="#top" class="kc-getx kc-cmpj" aria-label="Unlock EX"><span class="kc-getxin"><span>Unlock</span></span></a></div>
+</section>
+<!--tk2-start--><div style="margin: 0 0 40px"><div style="padding: 0"><div class="kc-tick" style="position: relative; overflow: hidden; background: rgba(255,255,255,0.025); border-top: 1px solid rgba(240,200,102,0.35); border-bottom: 1px solid rgba(240,200,102,0.18); z-index: 2; box-shadow: 0 0 28px rgba(240,200,102,0.08), 0 0 70px rgba(240,200,102,0.05), 0 14px 34px rgba(0,0,0,0.65)">
+<div style="-webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent)">
+<div class="kc-track" style="display: flex; align-items: center; width: max-content; font-family: 'Geist Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em">
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Champions Path ETB</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>280%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
 </div>
 
-<p class="ba-desc">AI breaks down market moves and set news with charts, the moment they happen.</p></div>
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Shining Fates ETB</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>190%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
 </div>
 
-<div class="ba-col">
-<div class="ba-lab">Instant eBay sale data.</div>
-<div class="ba-pan" role="img" aria-label="Price bot pulling eBay listings into an average price">
-<svg width="420" height="600" viewBox="0 0 420 600" style="position: absolute; inset: 0; z-index: 2" aria-hidden="true">
-<line class="pb-line pb-l1" x1="210" y1="300" x2="80" y2="100"></line>
-<line class="pb-line pb-l2" x1="210" y1="300" x2="340" y2="104"></line>
-<line class="pb-line pb-l3" x1="210" y1="300" x2="58" y2="500"></line>
-<line class="pb-line pb-l4" x1="210" y1="300" x2="360" y2="492"></line>
-<line class="pb-line pb-l5" x1="210" y1="300" x2="210" y2="96"></line>
-<line class="pb-line pb-l6" x1="210" y1="300" x2="210" y2="540"></line>
-</svg>
-<div class="ba-embed pb-card">
-<svg class="pb-img" viewBox="0 0 64 72" aria-hidden="true"><polygon points="46,8 58,2 58,62 46,70" fill="#7A1F4A" opacity="0.55"></polygon><polygon points="6,8 18,2 58,2 46,8" fill="#F25C7A" opacity="0.75"></polygon><rect x="6" y="8" width="40" height="62" rx="2" fill="#F25C7A"></rect><polygon points="6,40 46,26 46,70 6,70" fill="#7A1F4A" opacity="0.45"></polygon><rect x="6" y="44" width="40" height="9" fill="#FFD34D" opacity="0.85"></rect><circle cx="26" cy="28" r="10" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity="0.9"></circle><path d="M26 21 L28.5 26 L34 26.5 L30 30 L31.3 35.5 L26 32.5 L20.7 35.5 L22 30 L18 26.5 L23.5 26 Z" fill="#FFFFFF" opacity="0.9"></path></svg>
-<div class="pb-src">eBay AU</div>
-<div class="pb-ttl">151 Booster Bundle</div>
-<div class="pb-lbl">Average price:</div>
-<div class="pb-pricebox"><div class="pb-tick"><div class="pb-col"><div>$0.00</div><div>$205.94</div><div>$232.95</div><div>$225.03</div><div>$261.70</div><div>$243.36</div><div>$215.00 AUD</div></div></div>
-<div class="pb-stat"><span class="pb-comp pb-dots">Computing</span><span class="pb-ver">39 sales verified <b>✓</b></span></div></div>
-</div>
-<div class="pb-chip pb-c1" style="left: 22px; top: 82px; --dx: 128px; --dy: 200px"><b>$205.94</b></div>
-<div class="pb-chip pb-c2" style="left: 296px; top: 86px; --dx: -126px; --dy: 196px"><b>$259.95</b></div>
-<div class="pb-chip pb-c3" style="left: 14px; top: 482px; --dx: 152px; --dy: -200px"><b>$209.00</b></div>
-<div class="pb-chip pb-c4" style="left: 316px; top: 474px; --dx: -150px; --dy: -192px"><b>$371.70</b></div>
-<div class="pb-chip pb-c5" style="left: 168px; top: 70px; --dx: 0px; --dy: 214px"><b>$170.00</b></div>
-<div class="pb-chip pb-c6" style="left: 168px; top: 522px; --dx: 0px; --dy: -236px"><b>$198.50</b></div>
-
-<p class="ba-desc">Real sold prices for any product in seconds, averaged from recent eBay sales.</p></div>
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Celebrations ETB</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>180%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
 </div>
 
-<div class="ba-col">
-<div class="ba-lab">Immediate restock alerts.</div>
-<div class="ba-pan" role="img" aria-label="Restock monitor scanning store links and sending an in-stock alert">
-<div class="rs-mon">
-<div class="rs-mt"><span>MONITORING · 4 STORES</span><span class="rs-live">LIVE</span></div>
-<div class="rs-scan"></div>
-<div class="rs-row rs-hit"><span class="rs-dot"></span><u>jbhifi.com.au/products/pokemon-tcg-flowing-fists-bb</u></div>
-<div class="rs-row"><span class="rs-dot"></span><u>kmart.com.au/product/pokemon-tcg-etb-43512</u></div>
-<div class="rs-row"><span class="rs-dot"></span><u>bigw.com.au/product/pokemon-tcg-booster-box</u></div>
-<div class="rs-row"><span class="rs-dot"></span><u>target.com.au/p/pokemon-tcg-tin-71093</u></div>
-<div class="rs-row"><span class="rs-dot"></span><u>ebgames.com.au/product/pokemon-tcg-bundle</u></div>
-</div>
-<div class="rs-trail"></div>
-<div class="rs-fly">jbhifi.com.au/…/flowing-fists-bb</div>
-<div class="rs-msg">
-<div class="rs-head"><span class="ba-av">JB</span>JBHI-FI KANTO <span class="ba-app">APP</span><em>now</em></div>
-<div class="ba-embed rs-emb">
-<svg class="rs-thumb" viewBox="0 0 64 72" aria-hidden="true"><polygon points="46,8 58,2 58,62 46,70" fill="#8A3A0C" opacity="0.55"></polygon><polygon points="6,8 18,2 58,2 46,8" fill="#FF9A3D" opacity="0.75"></polygon><rect x="6" y="8" width="40" height="62" rx="2" fill="#FF9A3D"></rect><polygon points="6,40 46,26 46,70 6,70" fill="#8A3A0C" opacity="0.45"></polygon><rect x="6" y="44" width="40" height="9" fill="#FFF1C2" opacity="0.85"></rect><circle cx="26" cy="28" r="10" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity="0.9"></circle><path d="M26 21 L28.5 26 L34 26.5 L30 30 L31.3 35.5 L26 32.5 L20.7 35.5 L22 30 L18 26.5 L23.5 26 Z" fill="#FFFFFF" opacity="0.9"></path></svg>
-<div class="rs-big">IN STOCK</div>
-<div class="rs-ttl">Pokemon TCG - Flowing Fists Booster Bundle</div>
-<div class="rs-pr">$50.00</div>
-<div class="rs-btns"><span class="rs-buy">BUY</span></div>
-</div>
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Vivid Voltage ETB</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>95%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
 </div>
 
-<p class="ba-desc">Get pinged the second sealed stock drops at major Aussie retailers.</p></div>
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Evolving Skies Booster Box</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>60%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
 </div>
 
-<div class="ba-col">
-<div class="ba-lab">Custom profiles.</div>
-<div class="ba-pan" role="img" aria-label="A custom member profile with links, tags, portfolio value and seller rating">
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Prismatic Evolutions Bundle</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>60%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Sword & Shield Base Booster Box</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>58%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>151 Booster Bundle</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>55%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Battle Styles Booster Box</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>52%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Chilling Reign Booster Box</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>48%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Rebel Clash Booster Box</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>44%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Brilliant Stars Booster Box</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>41%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Darkness Ablaze Booster Box</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>37%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Pokemon GO ETB</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>32%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Fusion Strike Booster Box</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>29%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Paldea Evolved Booster Box</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #FF5A5F; background: color-mix(in srgb, #FF5A5F 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #FF5A5F 30%, transparent)"><span style="font-size: 8px">▼</span>7%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Paldean Fates ETB</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #FF5A5F; background: color-mix(in srgb, #FF5A5F 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #FF5A5F 30%, transparent)"><span style="font-size: 8px">▼</span>8%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Crown Zenith ETB</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #FF5A5F; background: color-mix(in srgb, #FF5A5F 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #FF5A5F 30%, transparent)"><span style="font-size: 8px">▼</span>5%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Champions Path ETB</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>280%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Shining Fates ETB</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>190%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Celebrations ETB</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>180%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Vivid Voltage ETB</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>95%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Evolving Skies Booster Box</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>60%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Prismatic Evolutions Bundle</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>60%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Sword & Shield Base Booster Box</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>58%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>151 Booster Bundle</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>55%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Battle Styles Booster Box</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>52%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Chilling Reign Booster Box</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>48%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Rebel Clash Booster Box</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>44%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Brilliant Stars Booster Box</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>41%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Darkness Ablaze Booster Box</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>37%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Pokemon GO ETB</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>32%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Fusion Strike Booster Box</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #4ADE80; background: color-mix(in srgb, #4ADE80 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #4ADE80 30%, transparent)"><span style="font-size: 8px">▲</span>29%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Paldea Evolved Booster Box</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #FF5A5F; background: color-mix(in srgb, #FF5A5F 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #FF5A5F 30%, transparent)"><span style="font-size: 8px">▼</span>7%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Paldean Fates ETB</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #FF5A5F; background: color-mix(in srgb, #FF5A5F 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #FF5A5F 30%, transparent)"><span style="font-size: 8px">▼</span>8%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 13px 0 13px 26px; white-space: nowrap; color: #CFCFCF">
+<span>Crown Zenith ETB</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px; font-size: 11px; color: #FF5A5F; background: color-mix(in srgb, #FF5A5F 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #FF5A5F 30%, transparent)"><span style="font-size: 8px">▼</span>5%</span>
+<span aria-hidden="true" style="color: #2E2E2E; font-size: 8px; padding-left: 14px">◆</span>
+</div>
+
+</div>
+</div>
+</div>
+</div></div><!--tk2-end-->
+<div id="kcFeat" class="kc-anims kf-wrap">
+<div class="kf-head"><div class="kc-cap" style="font-family: 'Sora', sans-serif; font-weight: 400; color: #C9A45A; text-align: center">In detail</div><h2 class="kc-goth kc-silver" style="margin: 18px 0 0; font-size: clamp(48px, 7vw, 96px); line-height: 0.95; text-align: center">Every feature.</h2></div>
+<section class="kf-row" id="f-insight"><div class="kf-txt"><span class="kf-n">01</span><h3 class="kc-goth">Advanced AI insights.</h3><p>Insight watches sold listings, print runs, price history and news around the clock, then flags anything trading under fair value. Every call comes with the price, the fair value and the gap, so you know exactly why it matters.</p></div><div class="ba-col">
+<div class="ba-pan" role="img" aria-label="AI insight reading charts, writing a breakdown and generating a chart image"><div class="ba-stage" style="transform:translateY(26px) scale(0.783)"><!--stg-->
+<!--qi-start--><div class="qi-pfp"><span class="qi-aura"></span><video src="/assets/c0a9d895f45191fecb14da5afcbab635.mp4" autoplay muted loop playsinline aria-label="Insight"></video></div><div class="qi-bub"><span class="qi-dots"><i></i><i></i><i></i></span></div><div class="qi-out kc-sync">
+<div class="qi-body"><div class="qi-msg"><div class="qi-t"><span>Undervalued right now</span></div><div class="qi-row qi-row0"><img src="/assets/50218e1ce4bfba980a50593c8ceaa2f2.png" alt=""><div class="qi-rn"><b>151 Booster Bundle</b><small>A$104 · fair A$128</small></div><em>−19%</em></div><div class="qi-row qi-row1"><img src="/assets/76bc8524d5ab864a9a87ade0ff70eb4f.png" alt=""><div class="qi-rn"><b>Prismatic Evolutions ETB</b><small>A$129 · fair A$155</small></div><em>−17%</em></div></div></div></div>
+<!--qi-end-->
+<!--/stg--></div><p class="ba-desc">AI reads every market signal and flags undervalued items the moment they appear.</p></div>
+</div></section>
+<section class="kf-row" id="f-ebay"><div class="kf-txt"><span class="kf-n">02</span><h3 class="kc-goth">Instant eBay sale data.</h3><p>Run one command and get the real sold price for any product, averaged from recent eBay AU sales and verified sale by sale. No more guessing from asking prices.</p></div><div class="ba-col">
+<div class="ba-pan" role="img" aria-label="Price bot pulling eBay listings into an average price"><div class="ba-stage" style="transform:translateY(0.3px) scale(0.973)"><!--stg-->
+<!--eb-start--><div class="eb-lz" style="left:210px;top:244px;width:202px;transform:rotate(-128.6deg)"><div class="eb-lz1 eb-lzs0"><div class="eb-lz2 eb-lzc0"></div></div></div><div class="eb-lz" style="left:210px;top:244px;width:193px;transform:rotate(-49.2deg)"><div class="eb-lz1 eb-lzs1"><div class="eb-lz2 eb-lzc1"></div></div></div><div class="eb-lz" style="left:210px;top:244px;width:206px;transform:rotate(-90.0deg)"><div class="eb-lz1 eb-lzs2"><div class="eb-lz2 eb-lzc2"></div></div></div><div class="eb-lz" style="left:210px;top:244px;width:190px;transform:rotate(135.0deg)"><div class="eb-lz1 eb-lzs3"><div class="eb-lz2 eb-lzc3"></div></div></div><div class="eb-lz" style="left:210px;top:244px;width:185px;transform:rotate(43.7deg)"><div class="eb-lz1 eb-lzs4"><div class="eb-lz2 eb-lzc4"></div></div></div><div class="eb-lz" style="left:210px;top:244px;width:182px;transform:rotate(88.7deg)"><div class="eb-lz1 eb-lzs5"><div class="eb-lz2 eb-lzc5"></div></div></div><div class="eb-mx eb-mx0" style="left:84px;top:86px"><div class="eb-my eb-my0"><div class="eb-chip eb-ch0"><img src="/assets/50218e1ce4bfba980a50593c8ceaa2f2.png" alt=""><div><b>A$205.94</b><small>Sold · 2m ago</small></div></div></div></div><div class="eb-mx eb-mx1" style="left:336px;top:98px"><div class="eb-my eb-my1"><div class="eb-chip eb-ch1"><img src="/assets/50218e1ce4bfba980a50593c8ceaa2f2.png" alt=""><div><b>A$259.95</b><small>Sold · 9m ago</small></div></div></div></div><div class="eb-mx eb-mx2" style="left:210px;top:38px"><div class="eb-my eb-my2"><div class="eb-chip eb-ch2"><img src="/assets/50218e1ce4bfba980a50593c8ceaa2f2.png" alt=""><div><b>A$232.95</b><small>Sold · 11m ago</small></div></div></div></div><div class="eb-mx eb-mx3" style="left:76px;top:378px"><div class="eb-my eb-my3"><div class="eb-chip eb-ch3"><img src="/assets/50218e1ce4bfba980a50593c8ceaa2f2.png" alt=""><div><b>A$209.00</b><small>Sold · 14m ago</small></div></div></div></div><div class="eb-mx eb-mx4" style="left:344px;top:372px"><div class="eb-my eb-my4"><div class="eb-chip eb-ch4"><img src="/assets/50218e1ce4bfba980a50593c8ceaa2f2.png" alt=""><div><b>A$198.50</b><small>Sold · 31m ago</small></div></div></div></div><div class="eb-mx eb-mx5" style="left:214px;top:426px"><div class="eb-my eb-my5"><div class="eb-chip eb-ch5"><img src="/assets/50218e1ce4bfba980a50593c8ceaa2f2.png" alt=""><div><b>A$221.00</b><small>Sold · 1h ago</small></div></div></div></div><div class="eb-card" style="left:210px;top:244px"><div class="eb-hd"><i class="eb-live"></i>eBay AU · sold listings</div>
+<div class="eb-row"><div class="eb-im"><span>?</span><img src="/assets/50218e1ce4bfba980a50593c8ceaa2f2.png" alt="151 Booster Bundle"></div><div><div class="eb-ttl">151 Booster Bundle</div><small>Average price</small><div class="eb-pv"><span class="eb-od"><span>A$---.--<br>A$205.94<br>A$232.95<br>A$221.03<br>A$215.00</span></span></div></div></div>
+<div class="eb-st"><div class="eb-wait"><span class="eb-dots"><i></i><i></i><i></i></span>Collecting sales</div><div class="eb-ver"><span>39 sales verified</span><em>✓</em></div></div></div>
+<!--eb-end-->
+<!--/stg--></div><p class="ba-desc">Real sold prices for any product in seconds, averaged from recent eBay sales.</p></div>
+</div></section>
+<section class="kf-row" id="f-restock"><div class="kf-txt"><span class="kf-n">03</span><h3 class="kc-goth">Immediate restock alerts.</h3><p>Target, Big W, JB Hi-Fi, EB Games and Kmart are monitored nonstop. The second sealed stock drops you get pinged with the product, the price and a link to buy.</p></div><div class="ba-col">
+<div class="ba-pan" role="img" aria-label="Restock monitor scanning store links and sending an in-stock alert"><div class="ba-stage" style="transform:translateY(-20.0px) scale(1.000)"><!--stg-->
+<!--rk-start--><div class="rk-mon"><div class="rk-hd"><i class="rk-live"></i>Monitoring · 5 stores<span>LIVE</span></div><div class="rk-rows"><div class="rk-scan"></div><div class="rk-row rk-r0"><img src="/assets/081d7f6a5d7cf56e1027efbc0275639e.png" alt="Target" style="height:24px"><span class="rk-st"><i></i><em class="rk-oos">Out of stock</em></span></div><div class="rk-row rk-r1"><img src="/assets/c352b1e654761c762f7508c0387a69c8.png" alt="Big W" style="height:17px"><span class="rk-st"><i></i><em class="rk-oos">Out of stock</em></span></div><div class="rk-row rk-r2 rk-jb"><img src="/assets/d82f25c3a39146c15d77795fdae7e894.png" alt="JB Hi-Fi" style="height:15px"><span class="rk-st"><i></i><em class="rk-oos">Out of stock</em><em class="rk-ins">In stock</em></span></div><div class="rk-row rk-r3"><img src="/assets/c3c66aadbdd3e994f90a531f352c9965.png" alt="EB Games" style="height:15px"><span class="rk-st"><i></i><em class="rk-oos">Out of stock</em></span></div><div class="rk-row rk-r4"><img src="/assets/569819eccfb275510f581689275313db.png" alt="Kmart" style="height:18px"><span class="rk-st"><i></i><em class="rk-oos">Out of stock</em></span></div></div></div>
+<div class="rk-lz"><div class="rk-lzi"></div></div>
+<div class="rk-card kc-sync"><div class="rk-wait"><span class="rk-dots"><i></i><i></i><i></i></span>Watching for stock</div>
+<div class="rk-alert"><div class="rk-ah"><i></i>JB Hi-Fi · restock</div><div class="rk-row2"><img src="/assets/76bc8524d5ab864a9a87ade0ff70eb4f.png" alt="Prismatic Evolutions ETB"><div><div class="rk-ins2">IN STOCK</div><div class="rk-nm">Prismatic Evolutions ETB</div><div class="rk-pr">A$129.00</div></div></div><div class="rk-buy">BUY NOW</div></div></div>
+<!--rk-end-->
+<!--/stg--></div><p class="ba-desc">Get pinged the second sealed stock drops at major Aussie retailers.</p></div>
+</div></section>
+<section class="kf-row" id="f-profiles"><div class="kf-txt"><span class="kf-n">04</span><h3 class="kc-goth">Custom profiles.</h3><p>Build a verified EX profile with your links, tags, Collectr value and seller rating. Anyone in the server can pull it up with /view-profile before they trade with you.</p></div><div class="ba-col">
+<div class="ba-pan" role="img" aria-label="A custom member profile with links, tags, portfolio value and seller rating"><div class="ba-stage" style="transform:translateY(-56.0px) scale(1.000)"><!--stg-->
 <div class="pr-cmd"><span class="pr-cav">J</span><b>jordan_tcg</b> used <span class="pr-slash">/view-profile</span> <span class="pr-men">@collector99</span></div>
 <div class="ba-embed pr-card">
 <div class="pr-top"><div><div class="pr-name">@collector99 <span class="pr-ex" role="img" aria-label="EX"><i></i></span></div><div class="pr-sub"><span class="pr-ver">✓</span>Verified seller</div><div class="pr-sub">Western Australia · Since 07/25</div></div><span class="pr-av"><svg viewBox="0 0 64 64" width="100%" height="100%" aria-hidden="true"><circle cx="32" cy="24" r="11" fill="#FFF6DE"/><path d="M12 58c2-12 10-18 20-18s18 6 20 18z" fill="#FFF6DE"/></svg></span></div>
@@ -972,11 +1516,10 @@ html{scroll-behavior:smooth}
 <div class="pr-rate"><span class="pr-stars">★★★★★<span>★★★★★</span></span><b>3.7</b><small>101 reviews</small></div>
 </div>
 
-<p class="ba-desc">Show off your collection, links and seller rating with a verified EX profile.</p></div>
-</div>
-<div class="ba-col">
-<div class="ba-lab">Set leaderboards.</div>
-<div class="ba-pan" role="img" aria-label="A set leaderboard ranking sets by total card value">
+<!--/stg--></div><p class="ba-desc">Show off your collection, links and seller rating with a verified EX profile.</p></div>
+</div></section>
+<section class="kf-row" id="f-leaderboards"><div class="kf-txt"><span class="kf-n">05</span><h3 class="kc-goth">Set leaderboards.</h3><p>Every set ranked by total card value and refreshed daily, so you can see at a glance which sets are carrying the market and which are slipping.</p></div><div class="ba-col">
+<div class="ba-pan" role="img" aria-label="A set leaderboard ranking sets by total card value"><div class="ba-stage" style="transform:translateY(-27.7px) scale(0.820)"><!--stg-->
 <div class="ba-embed lb-card">
 <div class="lb-h">Set leaderboard</div>
 <div class="lb-s">Ranked by total card value</div>
@@ -991,11 +1534,10 @@ html{scroll-behavior:smooth}
 <div class="lb-r lb-r9"><span class="lb-n">9.</span><span class="lb-nm">Battle Styles</span><span class="lb-v">$1,172</span></div>
 </div>
 
-<p class="ba-desc">Every set ranked by total card value, updated daily.</p></div>
-</div>
-<div class="ba-col">
-<div class="ba-lab">Undervalued items.</div>
-<div class="ba-pan" role="img" aria-label="A market update revealing two undervalued products">
+<!--/stg--></div><p class="ba-desc">Every set ranked by total card value, updated daily.</p></div>
+</div></section>
+<section class="kf-row" id="f-undervalued"><div class="kf-txt"><span class="kf-n">06</span><h3 class="kc-goth">Undervalued items.</h3><p>Products sitting below their 90-day average on eBay AU get called out in a market update before they move, with the discount spelled out.</p></div><div class="ba-col">
+<div class="ba-pan" role="img" aria-label="A market update revealing two undervalued products"><div class="ba-stage" style="transform:translateY(-28.0px) scale(0.949)"><!--stg-->
 <div class="ba-embed uv-card">
 <div class="uv-tag">Market update · 2 Dec 2026</div>
 <div class="uv-t">These are trading under value</div>
@@ -1008,11 +1550,10 @@ html{scroll-behavior:smooth}
 </div>
 <div class="uv-msg"><span class="uv-mav">J</span><div><div class="uv-mn">jordan_tcg <span>Today at 4:12 PM</span></div><div class="uv-mt">BUY NOW 🔥 these won't last</div></div></div>
 
-<p class="ba-desc">Products trading below their value, flagged before they move.</p></div>
-</div>
-<div class="ba-col">
-<div class="ba-lab">Sync Collectr.</div>
-<div class="ba-pan" role="img" aria-label="A Collectr portfolio breakdown spinning into a donut chart">
+<!--/stg--></div><p class="ba-desc">Products trading below their value, flagged before they move.</p></div>
+</div></section>
+<section class="kf-row" id="f-collectr"><div class="kf-txt"><span class="kf-n">07</span><h3 class="kc-goth">Sync Collectr.</h3><p>Link your Collectr account and see your whole portfolio broken down by set, with live value, right inside Discord.</p></div><div class="ba-col">
+<div class="ba-pan" role="img" aria-label="A Collectr portfolio breakdown spinning into a donut chart"><div class="ba-stage" style="transform:translateY(-26.9px) scale(0.923)"><!--stg-->
 <div class="ba-embed pf-card">
 <div class="pf-hd"><b>@collector99</b><span class="pf-btn">View on Collectr <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg></span></div>
 <div class="pf-sub">75 items · A$32,956</div>
@@ -1022,26 +1563,14 @@ html{scroll-behavior:smooth}
 </div>
 </div>
 
-<p class="ba-desc">Link your Collectr and see your whole portfolio broken down by set.</p></div>
-</div>
-</div><button type="button" class="kc-carbtn" data-kccar="1" aria-label="Next"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"></path></svg></button></div>
-</section>
-<section id="compare" style="max-width: 1240px; margin: 0 auto; padding: 0 24px 128px; box-sizing: border-box">
-<div style="margin-bottom: 40px; text-align: center">
-<h2 class="kc-goth kc-silver" style="margin: 0; font-size: clamp(48px, 7vw, 96px); line-height: 0.95">Compare.</h2>
-</div>
-<div class="kc-cmptw"><table class="kc-cmp">
-<thead><tr><th scope="col"><span class="kc-cmph">Features</span></th><th scope="col" class="kc-cmpb">Base</th><th scope="col" class="kc-cmpe"><span class="kc-exwrap kc-excmp" role="img" aria-label="EX"><span class="kc-exg2"><span class="kc-exlogo"><span class="kc-exfill"></span></span></span><span class="kc-exg"><span class="kc-exlogo"><span class="kc-exfill"></span></span></span><span class="kc-exlogo"><span class="kc-exfill"></span></span><span class="kc-exlogo"><span class="kc-exsh"></span></span><span class="kc-exg3"><span class="kc-exlogo"><span class="kc-exfill kc-exhi"></span></span></span><span class="kc-exg4"><span class="kc-exlogo"><span class="kc-exfill kc-exhi"></span></span></span><span class="kc-exg5"><span class="kc-exlogo"><span class="kc-exfill kc-exhi"></span></span></span><span class="kc-exg6"><span class="kc-exlogo"><span class="kc-exfill kc-exhi"></span></span></span><span class="kc-exring"></span></span></th></tr></thead>
-<tbody><tr><th scope="row">Set info &amp; rankings</th><td class="kc-cmpb"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td><td class="kc-cmpe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td></tr><tr><th scope="row">Community chat</th><td class="kc-cmpb"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td><td class="kc-cmpe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td></tr><tr><th scope="row">Essential buys</th><td class="kc-cmpb"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td><td class="kc-cmpe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td></tr><tr><th scope="row">Marketplace</th><td class="kc-cmpb"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td><td class="kc-cmpe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td></tr><tr><th scope="row">AI market analysis</th><td class="kc-cmpb"><span class="kc-cmpno" aria-label="Not included">–</span></td><td class="kc-cmpe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td></tr><tr><th scope="row">Online restock alerts</th><td class="kc-cmpb"><span class="kc-cmpno" aria-label="Not included">–</span></td><td class="kc-cmpe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td></tr><tr><th scope="row">In-store info</th><td class="kc-cmpb"><span class="kc-cmpno" aria-label="Not included">–</span></td><td class="kc-cmpe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td></tr><tr><th scope="row">Customisable alerts</th><td class="kc-cmpb"><span class="kc-cmpno" aria-label="Not included">–</span></td><td class="kc-cmpe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td></tr><tr><th scope="row">eBay sale analysis</th><td class="kc-cmpb"><span class="kc-cmpno" aria-label="Not included">–</span></td><td class="kc-cmpe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td></tr><tr><th scope="row">Undervalued items</th><td class="kc-cmpb"><span class="kc-cmpno" aria-label="Not included">–</span></td><td class="kc-cmpe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td></tr><tr><th scope="row">Profile customisation</th><td class="kc-cmpb"><span class="kc-cmpno" aria-label="Not included">–</span></td><td class="kc-cmpe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></td></tr></tbody>
-</table></div>
-<div style="display: flex; justify-content: center; margin-top: 40px"><a href="#top" class="kc-getx kc-cmpj" aria-label="Join EX"><span class="kc-getxin"><span>Join</span><span class="kc-getxl" aria-hidden="true"></span></span></a></div>
-</section>
+<!--/stg--></div><p class="ba-desc">Link your Collectr and see your whole portfolio broken down by set.</p></div>
+</div></section>
+<!--kf-end--></div>
 <section id="retailers" style="max-width: 1100px; margin: 0 auto; padding: 24px 24px 112px; box-sizing: border-box; text-align: center">
 <h2 class="kc-goth kc-silver" style="margin: 18px 0 48px; font-size: clamp(40px, 6vw, 80px); line-height: 0.95; text-align: center">Every site monitored.</h2>
 <div class="kc-mq"><div class="kc-mqr"><span class="kc-mqi"><img src="/assets/d82f25c3a39146c15d77795fdae7e894.png" alt="JB Hi-Fi" style="height: 38px"><i class="kc-lvp" style="animation-delay: -1.25s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/081d7f6a5d7cf56e1027efbc0275639e.png" alt="Target" style="height: 59px"><i class="kc-lvp" style="animation-delay: -1.48s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/569819eccfb275510f581689275313db.png" alt="Kmart" style="height: 39px"><i class="kc-lvp" style="animation-delay: -1.59s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/c352b1e654761c762f7508c0387a69c8.png" alt="Big W" style="height: 38px"><i class="kc-lvp" style="animation-delay: -1.88s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/c3c66aadbdd3e994f90a531f352c9965.png" alt="EB Games" style="height: 40px"><i class="kc-lvp" style="animation-delay: -1.48s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/320d9f8cd6abb2ed5f7925026e862b0c.png" alt="Costco" style="height: 50px"><i class="kc-lvp" style="animation-delay: -1.84s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/99cc5f9e91a59a395500bb2eedd188d0.png" alt="Myer" style="height: 35px"><i class="kc-lvp" style="animation-delay: -0.06s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/d82f25c3a39146c15d77795fdae7e894.png" alt="" style="height: 38px"><i class="kc-lvp" style="animation-delay: -0.93s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/081d7f6a5d7cf56e1027efbc0275639e.png" alt="" style="height: 59px"><i class="kc-lvp" style="animation-delay: -1.89s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/569819eccfb275510f581689275313db.png" alt="" style="height: 39px"><i class="kc-lvp" style="animation-delay: -1.30s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/c352b1e654761c762f7508c0387a69c8.png" alt="" style="height: 38px"><i class="kc-lvp" style="animation-delay: -1.80s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/c3c66aadbdd3e994f90a531f352c9965.png" alt="" style="height: 40px"><i class="kc-lvp" style="animation-delay: -0.23s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/320d9f8cd6abb2ed5f7925026e862b0c.png" alt="" style="height: 50px"><i class="kc-lvp" style="animation-delay: -0.94s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/99cc5f9e91a59a395500bb2eedd188d0.png" alt="" style="height: 35px"><i class="kc-lvp" style="animation-delay: -0.49s"><b></b>LIVE</i></span></div><div class="kc-mqr kc-mqr2" aria-hidden="true"><span class="kc-mqi"><img src="/assets/99cc5f9e91a59a395500bb2eedd188d0.png" alt="" style="height: 35px"><i class="kc-lvp" style="animation-delay: -1.09s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/320d9f8cd6abb2ed5f7925026e862b0c.png" alt="" style="height: 50px"><i class="kc-lvp" style="animation-delay: -1.15s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/c3c66aadbdd3e994f90a531f352c9965.png" alt="" style="height: 40px"><i class="kc-lvp" style="animation-delay: -0.03s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/c352b1e654761c762f7508c0387a69c8.png" alt="" style="height: 38px"><i class="kc-lvp" style="animation-delay: -0.43s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/569819eccfb275510f581689275313db.png" alt="" style="height: 39px"><i class="kc-lvp" style="animation-delay: -0.56s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/081d7f6a5d7cf56e1027efbc0275639e.png" alt="" style="height: 59px"><i class="kc-lvp" style="animation-delay: -1.83s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/d82f25c3a39146c15d77795fdae7e894.png" alt="" style="height: 38px"><i class="kc-lvp" style="animation-delay: -1.53s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/99cc5f9e91a59a395500bb2eedd188d0.png" alt="" style="height: 35px"><i class="kc-lvp" style="animation-delay: -0.32s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/320d9f8cd6abb2ed5f7925026e862b0c.png" alt="" style="height: 50px"><i class="kc-lvp" style="animation-delay: -1.59s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/c3c66aadbdd3e994f90a531f352c9965.png" alt="" style="height: 40px"><i class="kc-lvp" style="animation-delay: -0.28s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/c352b1e654761c762f7508c0387a69c8.png" alt="" style="height: 38px"><i class="kc-lvp" style="animation-delay: -1.23s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/569819eccfb275510f581689275313db.png" alt="" style="height: 39px"><i class="kc-lvp" style="animation-delay: -0.25s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/081d7f6a5d7cf56e1027efbc0275639e.png" alt="" style="height: 59px"><i class="kc-lvp" style="animation-delay: -0.00s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/d82f25c3a39146c15d77795fdae7e894.png" alt="" style="height: 38px"><i class="kc-lvp" style="animation-delay: -1.74s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/99cc5f9e91a59a395500bb2eedd188d0.png" alt="" style="height: 35px"><i class="kc-lvp" style="animation-delay: -0.42s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/320d9f8cd6abb2ed5f7925026e862b0c.png" alt="" style="height: 50px"><i class="kc-lvp" style="animation-delay: -0.43s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/c3c66aadbdd3e994f90a531f352c9965.png" alt="" style="height: 40px"><i class="kc-lvp" style="animation-delay: -1.96s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/c352b1e654761c762f7508c0387a69c8.png" alt="" style="height: 38px"><i class="kc-lvp" style="animation-delay: -1.74s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/569819eccfb275510f581689275313db.png" alt="" style="height: 39px"><i class="kc-lvp" style="animation-delay: -0.58s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/081d7f6a5d7cf56e1027efbc0275639e.png" alt="" style="height: 59px"><i class="kc-lvp" style="animation-delay: -1.92s"><b></b>LIVE</i></span><span class="kc-mqi"><img src="/assets/d82f25c3a39146c15d77795fdae7e894.png" alt="" style="height: 38px"><i class="kc-lvp" style="animation-delay: -1.08s"><b></b>LIVE</i></span></div></div>
 <p style="margin: 44px 0 0; font-family: 'Geist', sans-serif; font-size: 11px; letter-spacing: 0.04em; color: #5A5A5A">Kanto Capital is not affiliated with these retailers.</p>
 </section>
-
 <div style="padding: 0"><div class="kc-tick" style="position: relative; overflow: hidden; background: transparent; border-top: 1px solid rgba(240,200,102,0.35); border-bottom: 1px solid rgba(240,200,102,0.18); z-index: 2">
 <div style="-webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent)">
 <div class="kc-track" style="display: flex; align-items: center; width: max-content; font-family: 'Geist Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em">
@@ -1324,6 +1853,16 @@ class Component extends DCLogic {
   }
   componentDidMount() {
     var self = this;
+    this.ebSyncT = setInterval(function () {
+      var ms = document.querySelectorAll('.eb-card, .kc-sync');
+      for (var k = 0; k < ms.length; k++) { var c = ms[k]; if (!c.getAnimations) continue;
+        var m = c.getAnimations()[0]; if (!m || m.currentTime == null) continue;
+        var t = m.currentTime, D = m.effect.getTiming().duration, pan = c.closest('.ba-pan'); if (!pan) continue;
+        var els = pan.querySelectorAll('*');
+        for (var i = 0; i < els.length; i++) { var an = els[i].getAnimations(); for (var j = 0; j < an.length; j++) { var a = an[j]; if (a === m || a.currentTime == null) continue;
+          var tm = a.effect.getTiming(); if (tm.duration !== D || tm.delay !== 0) continue;
+          if (Math.abs(a.currentTime - t) > 40) a.currentTime = t; } } }
+    }, 200);
     this.onBurger = function (e) {
       var t = e.target && e.target.closest ? e.target : null;
       if (!t) return;
@@ -1333,6 +1872,33 @@ class Component extends DCLogic {
       if (t.closest('.kc-nav a') || !t.closest('.kc-hdr')) { hdr.classList.remove('kc-open'); }
     };
     document.addEventListener('click', this.onBurger);
+
+    var chatT = []; this.chatT = chatT;
+    (function () {
+      var log = document.getElementById('kcChLog'), inp = document.getElementById('kcChType'); if (!log || !inp) return;
+      var convos = [
+        { q: 'Should I buy 151 Booster Bundles right now?', a: '151 Bundles are sitting at <b>A$215</b>, about <b>12% under</b> their 90-day average. Print has slowed and sold listings are climbing. I’d call this a <b>buy</b>.', chart: [62,60,57,58,54,52,49,50,46,44,40], src: ['eBay sold', 'Price DB', 'PokeBeach'] },
+        { q: 'Is Prismatic Evolutions getting reprinted?', a: 'A reprint wave is <b>likely</b> before March based on recent restock patterns. Expect short-term dips, so hold off on sealed buys until it settles.', chart: [30,34,38,36,42,47,45,41,38,36,35], src: ['Release calendar', 'Restock logs'] },
+        { q: 'What’s the best set to hold long term?', a: '<b>Evolving Skies</b> still leads. Sealed supply keeps shrinking and booster boxes are up <b>+8%</b> this month.', chart: [70,66,64,60,58,55,51,48,44,40,36], src: ['Price DB', 'Set leaderboard'] }
+      ];
+      var k = 0, t = function (f, ms) { chatT.push(setTimeout(f, ms)); };
+      var mk = function (cls, html) { var d = document.createElement('div'); d.className = 'kc-msg ' + cls; d.innerHTML = html; log.appendChild(d); while (log.children.length > 4) log.removeChild(log.firstChild); return d; };
+      var spark = function (v) { var p = v.map(function (y, i) { return (i * 26) + ' ' + y; }).join(' L'); return '<svg class="kc-mchart" viewBox="0 20 260 60" preserveAspectRatio="none" aria-hidden="true"><path d="M' + p + ' L260 80 L0 80 Z" fill="rgba(59,212,91,.12)"/><path d="M' + p + '" fill="none" stroke="#3BD45B" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>'; };
+      var run = function () {
+        var c = convos[k++ % convos.length], i = 0;
+        inp.classList.add('on'); inp.textContent = '';
+        var typeQ = function () { if (i <= c.q.length) { inp.textContent = c.q.slice(0, i++); t(typeQ, 28); } else t(send, 350); };
+        var send = function () { inp.classList.remove('on'); inp.textContent = 'Ask Insight anything…'; mk('u', c.q); t(think, 400); };
+        var think = function () { var d = mk('a', '<span class="kc-think">✦ Analysing market data…</span>'); t(function () { stream(d); }, 1300); };
+        var stream = function (d) {
+          var words = c.a.split(' '), n = 0;
+          var step = function () { if (n <= words.length) { d.innerHTML = words.slice(0, n++).join(' ') + '<span class="kc-cur"></span>'; t(step, 55); } else { d.innerHTML = c.a + spark(c.chart) + '<div class="kc-src">' + c.src.map(function (x) { return '<span>' + x + '</span>'; }).join('') + '</div>'; t(run, 4200); } };
+          step();
+        };
+        typeQ();
+      };
+      t(run, 600);
+    })();
     this.kcIO = ('IntersectionObserver' in window) ? new IntersectionObserver(function (es) {
       es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('kc-on'); self.kcIO.unobserve(en.target); } });
     }, { threshold: 0.35 }) : null;
@@ -1366,6 +1932,16 @@ class Component extends DCLogic {
       row.scrollIntoView({ behavior: 'smooth', block: 'center' });
     };
     document.addEventListener('click', this.onTierClick);
+    this.onKfMore = function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href^="#f-"]') : null;
+      if (!a) return;
+      e.preventDefault();
+      var col = a.closest('#kcCar > div'); if (col && !col.classList.contains('kc-act')) return;
+      var t = document.getElementById(a.getAttribute('href').slice(1)); if (!t) return;
+      t.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      t.classList.add('kf-hl'); clearTimeout(self.kfHlT); self.kfHlT = setTimeout(function () { t.classList.remove('kf-hl'); }, 1800);
+    };
+    document.addEventListener('click', this.onKfMore);
     this.onCar = function (e) {
       var b = e.target && e.target.closest ? e.target.closest('[data-kccar]') : null;
       var col = !b && e.target && e.target.closest ? e.target.closest('#kcCar > div') : null;
@@ -1431,10 +2007,12 @@ class Component extends DCLogic {
     }
   }
   componentWillUnmount() {
+    clearInterval(this.ebSyncT);
     if (this.onRev) document.removeEventListener('click', this.onRev);
     if (this.onBurger) document.removeEventListener('click', this.onBurger);
     if (this.kcIO) this.kcIO.disconnect();
-    if (this.kcFarIO) this.kcFarIO.disconnect();
+    if (this.kcFarIO) this.kcFarIO.disconnect(); document.removeEventListener('click', this.onKfMore);
+    if (this.chatT) this.chatT.forEach(clearTimeout);
     clearInterval(this.kcObsT);
     if (this.onTierClick) document.removeEventListener('click', this.onTierClick);
     if (this.onCar) document.removeEventListener('click', this.onCar);
