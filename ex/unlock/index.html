@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unlock EX · Kanto Capital</title>
+<link rel="icon" type="image/png" sizes="256x256" href="/assets/favicon-ex.png?v=3">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,500..900;1,62..125,700..900&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#050505}
+.co{position:relative;min-height:900px;box-sizing:border-box;padding:28px max(16px,env(safe-area-inset-left,0px)) 80px;background:radial-gradient(60% 50% at 50% 0%,rgba(231,181,63,.10),transparent 70%),#050505;font-family:'Geist',sans-serif;color:#DBDEE1;overflow:hidden}
+.co-top{display:flex;justify-content:center;margin-bottom:56px}
+.co-top img{height:40px;width:auto;filter:drop-shadow(0 0 6px rgba(255,255,255,.38)) drop-shadow(0 0 16px rgba(255,255,255,.15))}
+.co-h{margin:0;text-align:center;font-family:'Archivo','Arial Black',sans-serif;font-style:italic;font-weight:900;font-stretch:112%;font-size:clamp(40px,6vw,72px);line-height:1;letter-spacing:-.01em;text-transform:uppercase;color:#fff;filter:drop-shadow(0 0 14px rgba(255,255,255,.16))}
+.co-sub{margin:16px auto 0;text-align:center;font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:#A6A6A6}
+.co-bar{display:flex;align-items:center;justify-content:center;gap:0;margin:44px auto 34px;max-width:560px}
+.co-dot{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:600 12px 'Geist Mono',monospace;color:#6B6B6B;background:#0E0E0F;box-shadow:inset 0 0 0 1px #2A2A2A;flex:none;transition:all .35s ease}
+.co-dot.co-on{color:#2C1801;background:linear-gradient(180deg,#F6DC94,#E2AE45 55%,#D69A38);box-shadow:0 0 16px rgba(231,170,60,.45)}
+.co-dot.co-dok{color:#04140A;background:#3BD45B;box-shadow:0 0 14px rgba(59,212,91,.4)}
+.co-ln{flex:1;height:2px;background:#222;position:relative;overflow:hidden}
+.co-ln::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#3BD45B,#E7B53F);transform:scaleX(0);transform-origin:0 50%;transition:transform .5s ease}
+.co-ln.co-fill::after{transform:scaleX(1)}
+.co-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:1080px;margin:44px auto 0;align-items:stretch}
+.co-s{position:relative;min-width:0;display:flex;flex-direction:column;padding:26px 24px 24px;border-radius:22px;background:radial-gradient(120% 80% at 50% 0%,#17181B,#0C0C0D 70%);box-shadow:inset 0 0 0 1px #24262A;transition:opacity .35s ease,box-shadow .35s ease,transform .35s ease}
+.co-s.co-now{box-shadow:inset 0 0 0 1.5px rgba(231,181,63,.75),0 0 30px rgba(231,181,63,.18),0 0 70px rgba(231,181,63,.07)}
+.co-s.co-done{box-shadow:inset 0 0 0 1.5px rgba(59,212,91,.55),0 0 24px rgba(59,212,91,.12)}
+.co-s.co-lock{opacity:.42}
+.co-n{font:600 11px 'Geist Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:#C9A45A}
+.co-s.co-done .co-n{color:#3BD45B}
+.co-t{margin:10px 0 0;font-family:'Archivo','Arial Black',sans-serif;font-style:italic;font-weight:900;font-stretch:112%;font-size:24px;line-height:1.05;text-transform:uppercase;color:#fff}
+.co-d{margin:10px 0 22px;font-size:14px;line-height:1.6;color:#9A9A9A}
+.co-d b{color:#E8E8E8;font-weight:600}
+.co-btn{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:10px;height:48px;border:0;border-radius:999px;cursor:pointer;font-family:'Geist',sans-serif;font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;transition:filter .2s ease,transform .2s ease}
+.co-btn:active{transform:scale(.98)}
+.co-dc{color:#fff;background:#5865F2;box-shadow:0 0 22px rgba(88,101,242,.45)}
+.co-dc:hover{filter:brightness(1.08)}
+.co-dc svg{width:20px;height:20px;flex:none}
+.co-gold{color:#3E2204;background:linear-gradient(180deg,#F6DC94 0%,#EDC566 28%,#E2AE45 55%,#D69A38 78%,#E9C06A 100%);box-shadow:inset 0 0 6px 1px rgba(255,240,200,.55),inset 0 1px 0 rgba(255,246,214,.6),0 0 18px rgba(231,170,60,.3),0 6px 16px rgba(0,0,0,.4)}
+.co-gold:hover{filter:brightness(1.05)}
+.co-ghost{color:#E8E8E8;background:#151517;box-shadow:inset 0 0 0 1px #2E2E32}
+.co-s.co-lock .co-btn{pointer-events:none;filter:grayscale(1)}
+.co-ok{margin-top:auto;display:flex;align-items:center;gap:12px;height:48px;padding:0 14px;border-radius:14px;background:rgba(59,212,91,.08);box-shadow:inset 0 0 0 1px rgba(59,212,91,.35);font-size:14px;color:#E8E8E8}
+.co-av{width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#5865F2,#8E7BFF);display:grid;place-items:center;font:700 12px 'Geist',sans-serif;color:#fff;flex:none}
+.co-ok i{margin-left:auto;width:20px;height:20px;border-radius:50%;background:#3BD45B;display:grid;place-items:center;font-style:normal;font-size:12px;color:#04140A;font-weight:800}
+.co-spin{width:16px;height:16px;border-radius:50%;border:2px solid rgba(255,255,255,.35);border-top-color:#fff;animation:coSpin .7s linear infinite}
+@keyframes coSpin{to{transform:rotate(360deg)}}
+.co-price{display:flex;align-items:baseline;gap:8px;margin:-8px 0 20px}
+.co-price small{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#8C8C8C}
+.co-price span{font-family:'Archivo',sans-serif;font-weight:800;font-size:34px;letter-spacing:-.02em;color:#fff}
+.co-free{display:inline-block;margin-bottom:14px;padding:5px 10px;border-radius:999px;font:600 10px 'Geist',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#1A1206;background:linear-gradient(180deg,#F4E3B0,#D8BF80 55%,#A88B52);align-self:flex-start}
+.co-fine{margin:28px auto 0;max-width:640px;text-align:center;font-size:12px;line-height:1.7;color:#6E6E6E}
+.co-back{position:absolute;left:max(24px,env(safe-area-inset-left,0px));top:34px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#8C8C8C;text-decoration:none}
+.co-back:hover{color:#fff}
+.co-ex.co-s{background:radial-gradient(120% 60% at 50% 112%,rgba(231,181,63,0.2),transparent 60%),#0B0B0B}.co-ex.co-s.co-now,.co-ex.co-s.co-lock{box-shadow:inset 0 0 0 1.5px #C9962F,0 0 24px rgba(217,165,53,0.2),0 10px 28px rgba(0,0,0,0.5)}.co-exh{display:flex;align-items:center;justify-content:space-between;margin:14px 0 18px}.co-kanto{height:21px;width:auto;filter:drop-shadow(0 0 8px rgba(255,255,255,.18))}.co-exl{height:34px;width:auto;filter:drop-shadow(0 0 10px rgba(231,181,63,.55)) drop-shadow(0 0 22px rgba(231,181,63,.25))}.co-tpl{list-style:none;margin:0 0 22px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:9px 14px;font-size:12.5px;line-height:1.35;color:#C9C9C9}.co-tpl li{display:flex;align-items:center;white-space:nowrap}.co-tpl li:not(.co-more):before{content:"";flex:none;width:13px;height:13px;margin-right:7px;background:#E7B53F;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/contain no-repeat}.co-tpl li.co-more{grid-column:1/-1;color:#E7B53F;font-weight:700;letter-spacing:.04em}.co-tpl li.co-more:before{content:"+";margin-right:8px}.co-cancel{display:block;margin-top:12px;text-align:center;font:500 11px 'Geist Mono',monospace;letter-spacing:.06em;color:#7A7A7A}
+
+/*gold*/.kc-gold{color:#050505;background:linear-gradient(90deg,#E7B53F,#FFE9A8,#D19B2F);border:0;box-shadow:inset 0 0 0 1px rgba(90,55,10,0.9),inset 0 2px 0 1px rgba(255,245,210,0.85),inset 0 5px 5px rgba(255,255,255,0.3),inset 0 -2px 0 1px rgba(255,230,170,0.5),inset 0 -6px 6px rgba(80,45,0,0.3),0 0 24px rgba(231,181,63,0.3),0 8px 24px rgba(0,0,0,0.5)}
+.kc-tpbtn{display:flex;align-items:center;justify-content:center;height:46px;border-radius:999px;font-family:'Geist',sans-serif;font-size:13px;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:#000000}
+.kc-tpbtn{gap:10px;text-decoration:none}
+.kc-gold.kc-goldsoft{box-shadow:inset 0 0 0 1px rgba(90,55,10,0.55),inset 0 1px 0 rgba(255,245,210,0.7),inset 0 -1px 0 rgba(80,45,0,0.2),0 0 22px rgba(231,181,63,0.28),0 8px 24px rgba(0,0,0,0.5)}
+.kc-getxin>span:first-child,.kc-tpbtn.kc-gold,.kc-gbtn>span:first-child{color:#000;text-shadow:0 1px 0 rgba(255,248,222,0.8),0 -1px 0 rgba(90,55,10,0.35)}
+.kc-gbtn{gap:0}
+.kc-gbtn>span:first-child{margin-right:-0.22em}
+.kc-gbtn .kc-getxl{display:inline-block;margin-left:5px;top:3px;width:38px;height:23px}
+.kc-tpbtn.kc-gold.kc-goldsoft{box-shadow:inset 0 0 0 1px rgba(90,55,10,0.9),inset 0 2px 0 1px rgba(255,245,210,0.85),inset 0 5px 5px rgba(255,255,255,0.3),inset 0 -2px 0 1px rgba(255,230,170,0.5),inset 0 -6px 6px rgba(80,45,0,0.3),0 0 24px rgba(231,181,63,0.3),0 8px 24px rgba(0,0,0,0.5)}
+.kc-getxin,.kc-tpbtn.kc-gold,.kc-tpbtn.kc-gold.kc-goldsoft{background:linear-gradient(180deg,#F6DC94 0%,#EDC566 28%,#E2AE45 55%,#D69A38 78%,#E9C06A 100%)!important;box-shadow:inset 0 0 6px 1px rgba(255,240,200,.55),inset 0 1px 0 rgba(255,246,214,.6)!important;color:#9A6418!important}
+.kc-tpbtn.kc-gold,.kc-tpbtn.kc-gold.kc-goldsoft{box-shadow:inset 0 0 6px 1px rgba(255,240,200,.55),inset 0 1px 0 rgba(255,246,214,.6),0 0 18px rgba(231,170,60,.3),0 6px 16px rgba(0,0,0,.4)!important}
+.kc-getxin>span:first-child,.kc-tpbtn.kc-gold,.kc-gbtn>span:first-child,.kc-cmpj .kc-getxin>span:first-child{color:#9A6418!important;text-shadow:0 0 1px rgba(255,255,255,.2)!important}
+@media (hover:hover){.kc-getx:hover .kc-getxin,.kc-tpbtn.kc-gold:hover{filter:brightness(1.05)}}
+.kc-getxin>span:first-child,.kc-tpbtn.kc-gold>span,.kc-gbtn>span:first-child,.kc-cmpj .kc-getxin>span:first-child{background:linear-gradient(180deg,#4C2A04,#2C1801);-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;text-shadow:none!important}
+.kc-tpbtn.kc-gold{text-shadow:none!important}
+html body .kc-getxin>span:first-child,html body .kc-gbtn>span:first-child,html body .kc-cmpj .kc-getxin>span:first-child{color:#000!important;text-shadow:none!important}
+html body .kc-tpbtn.kc-gold,html body .kc-tpbtn.kc-gold.kc-goldsoft{background:linear-gradient(90deg,#E7B53F,#FFE9A8,#D19B2F)!important;color:#050505!important;text-shadow:none!important;box-shadow:inset 0 0 0 1px rgba(90,55,10,0.55),inset 0 1px 0 rgba(255,245,210,0.7),inset 0 -1px 0 rgba(80,45,0,0.2),0 0 22px rgba(231,181,63,0.28),0 8px 24px rgba(0,0,0,0.5)!important}
+.co-gb{width:100%;margin-top:auto;border:0;padding:0;cursor:pointer;box-sizing:border-box}/*gold-end*/
+
+/*rvglow*/.co-s{box-shadow:inset 0 0 0 1px #24262A!important}.co-s.co-now{box-shadow:inset 0 0 0 1px rgba(201,150,47,0.35),0 0 26px rgba(231,181,63,0.18),0 0 60px rgba(231,181,63,0.07)!important}.co-s.co-now::before,.co-s.co-now::after{content:"";position:absolute;left:-12px;right:-12px;height:72px;box-sizing:border-box;border:12px solid transparent;pointer-events:none;z-index:2;box-shadow:inset 0 0 0 1.5px #FFE3A0;filter:drop-shadow(0 0 3px rgba(255,214,120,0.95)) drop-shadow(0 0 10px rgba(231,181,63,0.7))}.co-s.co-now::before{top:-12px;border-bottom:0;border-radius:34px 34px 0 0;-webkit-mask-image:linear-gradient(180deg,#000 25%,transparent 95%);mask-image:linear-gradient(180deg,#000 25%,transparent 95%)}.co-s.co-now::after{bottom:-12px;border-top:0;border-radius:0 0 34px 34px;-webkit-mask-image:linear-gradient(0deg,#000 25%,transparent 95%);mask-image:linear-gradient(0deg,#000 25%,transparent 95%)}.co-s.co-done .co-n{color:#C9A45A}/*rvglow-end*/
+@media (max-width:860px){.co-grid{grid-template-columns:1fr;max-width:460px}.co-top{margin:30px 0 40px}.co-back{top:24px}}
+@media (prefers-reduced-motion:reduce){.co *{transition:none!important;animation:none!important}}
+.co-note{margin:18px auto 0;max-width:520px;text-align:center;font-size:13px;line-height:1.5;color:#FFB4A8}.co-sw{margin-left:auto;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#8C8C8C;text-decoration:none}.co-sw:hover{color:#fff}.co-ok .co-sw+i{margin-left:10px}.co-ok b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}a.co-btn{box-sizing:border-box}.co-s.co-lock a{pointer-events:none}
+</style>
+</head>
+<body>
+<template id="coTpl"><div class="co">
+<a class="co-back" href="/ex/">&larr; Back</a>
+<div class="co-top"><img src="/assets/2a7a091df41567bb4ffe28f3b3d65d46.png" alt="Kanto EX"></div>
+<h1 class="co-h">You&rsquo;re almost in.</h1>
+<p class="co-note" id="coNote" hidden></p>
+<div class="co-grid">
+<section class="co-s {{s1}}" aria-label="Step 1, connect Discord">
+<span class="co-n">Step 01</span>
+<h2 class="co-t">Connect Discord</h2>
+<p class="co-d">Please ensure you link the Discord you wish to use for accessing <b>Kanto Capital</b>.</p>
+<a class="co-btn co-dc" href="https://kanto-checkout.kantocapitalbusiness.workers.dev/connect" data-co="connect" style="display: {{c1btn}}"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M20.3 4.4A19.6 19.6 0 0 0 15.4 3l-.6 1.3a18.2 18.2 0 0 0-5.6 0L8.6 3a19.5 19.5 0 0 0-4.9 1.5C.6 9.1-.3 13.6.2 18.1a19.7 19.7 0 0 0 6 3l1.3-2.1a12.8 12.8 0 0 1-2-.9l.5-.4a14 14 0 0 0 12 0l.5.4c-.6.4-1.3.7-2 .9l1.3 2.1a19.6 19.6 0 0 0 6-3c.5-5.2-.9-9.7-3.5-13.7ZM8.3 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm7.4 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z"/></svg>Connect Discord</a>
+<div class="co-btn co-dc" style="display: {{c1busy}}"><span class="co-spin"></span>Connecting</div>
+<div class="co-ok" style="display: {{c1ok}}"><span class="co-av" id="coAv"></span><b id="coUser"></b><a class="co-sw" href="https://kanto-checkout.kantocapitalbusiness.workers.dev/connect">Switch</a><i>&#10003;</i></div>
+</section>
+<section class="co-s co-ex {{s2}}" aria-label="Step 2, claim your EX trial">
+<span class="co-n">Step 02</span>
+<div class="co-exh"><img class="co-kanto" src="/assets/39fb736864c75716633b82ca1ee51c8b.png" alt="Kanto"><img class="co-exl" src="/assets/ec1d99da29ca1811dd91b5f3a060bce6.webp" alt="EX"></div>
+<ul class="co-tpl"><li>Exclusive Picks</li><li>eBay Bot</li><li>Restock Monitors</li><li>Profile Customisation</li><li class="co-more">Heaps more</li></ul>
+<a class="kc-tpbtn kc-gold kc-goldsoft kc-gbtn co-gb" href="https://kanto-checkout.kantocapitalbusiness.workers.dev/checkout" data-co="pay" style="display: {{c2btn}}"><span>Claim your trial</span></a>
+<div class="kc-tpbtn kc-gold kc-goldsoft kc-gbtn co-gb" style="display: {{c2busy}}"><span>Processing</span></div>
+<div class="co-ok" style="display: {{c2ok}}"><span class="co-av" style="background: linear-gradient(180deg,#F6DC94,#D69A38); color: #2C1801">EX</span>Trial claimed<i>&#10003;</i></div>
+<span class="co-cancel">Cancel anytime</span>
+</section>
+<section class="co-s {{s3}}" aria-label="Step 3, get access">
+<span class="co-n">Step 03</span>
+<h2 class="co-t">You&rsquo;re in</h2>
+<p class="co-d">Your <b>EX role is added automatically</b>. Every channel, bot and Insight&trade; pick unlocks straight away.</p>
+<a class="co-btn co-ghost" href="https://kanto-checkout.kantocapitalbusiness.workers.dev/claim" data-co="open">Open Kanto in Discord</a>
+</section>
+</div>
+<p class="co-fine">Payments are handled by our secure checkout. We only read your Discord username and ID to assign your role; we never post or message as you.</p>
+</div></template>
+<div id="coRoot"></div>
+<noscript><p style="text-align:center;color:#ccc;font-family:sans-serif;padding:40px">Please turn on JavaScript, or <a style="color:#E7B53F" href="https://kanto-checkout.kantocapitalbusiness.workers.dev/join">continue here</a>.</p></noscript>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  var user = (q.get('u') || '').slice(0, 40), name = (q.get('g') || '').slice(0, 40);
+  var c = user ? 2 : 0, p = user && q.get('paid') === '1' ? 2 : 0;
+  function vals() {
+    var connected = c === 2, paid = p === 2;
+    return {
+      s1: connected ? 'co-done' : 'co-now',
+      s2: !connected ? 'co-lock' : (paid ? 'co-done' : 'co-now'),
+      s3: paid ? 'co-now' : 'co-lock',
+      c1btn: c === 0 ? 'flex' : 'none', c1busy: c === 1 ? 'flex' : 'none', c1ok: c === 2 ? 'flex' : 'none',
+      c2btn: p === 0 ? 'flex' : 'none', c2busy: p === 1 ? 'flex' : 'none', c2ok: p === 2 ? 'flex' : 'none'
+    };
+  }
+  var tpl = document.getElementById('coTpl').innerHTML, root = document.getElementById('coRoot');
+  function render() {
+    var v = vals();
+    root.innerHTML = tpl.replace(/\{\{(\w+)\}\}/g, function (m, k) { return v[k] == null ? '' : v[k]; });
+    var u = document.getElementById('coUser'), av = document.getElementById('coAv');
+    if (u) u.textContent = '@' + user;
+    if (av) av.textContent = (name || user || 'K').charAt(0).toUpperCase();
+    var note = document.getElementById('coNote');
+    if (note && q.get('expired') === '1' && !user) { note.textContent = 'Your Discord connection timed out. Please connect again.'; note.hidden = false; }
+  }
+  render();
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('[data-co]') : null;
+    if (!a) return;
+    var k = a.getAttribute('data-co');
+    if (k === 'connect' && c === 0) { c = 1; render(); location.href = a.href; e.preventDefault(); }
+    if (k === 'pay' && c === 2 && p === 0) { p = 1; render(); location.href = a.href; e.preventDefault(); }
+  });
+  window.addEventListener('pageshow', function (e) { if (e.persisted) { c = user ? 2 : 0; p = user && q.get('paid') === '1' ? 2 : 0; render(); } });
+})();
+</script>
+</body>
+</html>
