@@ -2001,7 +2001,7 @@ class Component extends DCLogic {
             var o = OUTS[i] || OUT;
             var it = INTROS[i] || 0;
             timers.push(setTimeout(function () { show(i); }, t0));
-            timers.push(setTimeout(function () { var pi = cols[i].querySelector('.ba-pan'); if (pi) pi.classList.add('kc-go'); }, t0 + it));
+            timers.push(setTimeout(function () { var pi = cols[i].querySelector('.ba-pan'); if (pi) pi.classList.add('kc-go'); var kv = i === 0 && pi ? pi.querySelector('video') : null; if (kv) { var g0 = performance.now(); var rr = function (a, b, x) { return Math.max(0, Math.min(1, (x - a) / (b - a))); }; timers.push(setInterval(function () { var e = performance.now() - g0; var r = 1 + rr(860, 1300, e) * (1 - rr(1500, 1700, e)) * 1.8 + rr(1680, 1900, e) * (1 - rr(2700, 2900, e)) * 2.2; if (e > 3200) r = 1; if (Math.abs(kv.playbackRate - r) > .02) kv.playbackRate = r; if (kv.paused) { var pr = kv.play(); if (pr && pr.catch) pr.catch(function () {}); } }, 80)); } }, t0 + it));
             timers.push(setTimeout(function () { cols[i].classList.add('kc-ovout'); }, t0 + it + o));
           })(i, at), at += (INTROS[i] || 0) + (OUTS[i] || OUT) + 220;
           var more = pan.querySelector('.kc-ovmore'), END = at;
